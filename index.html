@@ -17,6 +17,7 @@
 </head>
 <body>
 <a class="skip button-sm" href="#main">Skip to content</a>
+<div class="band">
 <header class="nav" id="nav">
   <a class="brand title-3" href="/"><img src="/favicon.svg" alt="" width="24" height="24">PaidProof</a>
   <nav class="nav-links" aria-label="Main">
@@ -25,53 +26,85 @@
   <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open the menu"><span></span><span></span></button>
 </header>
 <div class="menu" id="menu" hidden><nav aria-label="Main, small screens"><a class="heading-4" href="#match">Match</a><a class="heading-4" href="#how">How it works</a><a class="heading-4" href="#questions">Questions</a></nav></div>
+</div>
 
 <main id="main">
-  <section class="hero wrap">
-    <div class="hero-copy">
-      <h1 class="heading-1">Know who paid for your fest<br>and see the proof</h1>
-      <p class="body-3 lede">Add the sign up sheet and the bank statement. Code matches the clear payments. An agent reads the notes that explain the rest, shows you the line behind each one, and waits for your yes.</p>
-      <div class="hero-act">
-        <button class="btn button-md" type="button" id="hero-start">Match a sample fest</button>
-        <a class="link button-md" href="#match" id="hero-own">Use your own files</a>
-      </div>
-      <p class="caption-2 quiet">Free. Your files are not stored on our server.</p>
+<section class="band"><div class="hero wrap">
+  <h1 class="heading-1">Know who paid<br>and see the proof</h1>
+  <div class="hero-side">
+    <p class="body-2">Add your fest’s sign up sheet and the bank statement. PaidProof finds the payment behind each student, shows the line that proves it, and asks you about the unclear ones.</p>
+    <div class="acts">
+      <button class="btn button-md" type="button" id="hero-start">Match a sample fest</button>
+      <a class="link button-md" href="#match" id="hero-own">Use your own files</a>
     </div>
-    <figure class="pair">
-      <div class="sheet">
-        <p class="caption-1 quiet">Sign up sheet, row 84</p>
-        <p class="title-2">Dhruv Chandra owes ₹299</p>
-        <p class="title-2" lang="hi">मम्मी के अकाउंट से भेजा है, <mark>नाम सुनीता</mark></p>
-        <p class="caption-2 quiet">In English: “Sent from mummy’s account, the name is Sunita”</p>
-      </div>
-      <div class="sheet">
-        <p class="caption-1 quiet">Bank statement, line 88</p>
-        <p class="raw mono on">UPI/CR/636706366498/<mark>SUNITA HEGDE</mark>, <mark>299.00</mark></p>
-        <p class="caption-2 verdict"><i class="ic ok" data-ic="check-circle"></i>The amount fits and no one else is using this payment</p>
-      </div>
-      <figcaption class="caption-2 quiet">From the small sample. You get the last word with one tap.</figcaption>
-    </figure>
-  </section>
+  </div>
 
-  <section class="wrap" id="match" aria-labelledby="match-h">
-    <h2 class="heading-3" id="match-h">Match a fest</h2>
-    <div class="desk" id="desk"><noscript><p class="body-3">This tool needs JavaScript. You can also run it from the terminal, as the readme explains.</p></noscript></div>
-  </section>
+  <figure class="board" id="board" aria-label="Four sign ups from the sample, each joined to the payment that covers it">
+    <div class="paper slip" style="--at:1/4" data-to="88" data-state="waiting" id="try-slip">
+      <p class="paper-top title-3"><span>Dhruv Chandra</span><span class="num">₹299</span></p>
+      <p class="body-3" lang="hi">“मम्मी के अकाउंट से भेजा है, <mark>नाम सुनीता</mark>”</p>
+      <p class="caption-2 quiet">In English: “Sent from mummy’s account, the name is Sunita”</p>
+    </div>
+    <div class="paper pay" style="--at:5/9" data-line="88" id="try-pay">
+      <p class="paper-top title-3"><span><mark>SUNITA HEGDE</mark></span><span class="num">₹299</span></p>
+      <p class="caption-2 quiet">Bank statement, line 88</p>
+      <div class="try"><p class="body-5" id="try-text" role="status">Is this Dhruv’s payment?</p><button class="btn button-sm" type="button" id="try-yes"><i class="ic" data-ic="check-circle"></i><span>Yes, match it</span></button></div>
+    </div>
+    <div class="paper slip" style="--at:4/7" data-to="85">
+      <p class="paper-top title-3"><span>Keerthana Patil</span><span class="num">₹299</span></p>
+      <p class="body-6">“Paid for 2 people: me and <mark>Gauri Kulkarni</mark>”</p>
+    </div>
+    <div class="paper slip" style="--at:7/10" data-to="85">
+      <p class="paper-top title-3"><span>Gauri Kulkarni</span><span class="num">₹299</span></p>
+      <p class="body-6">“my friend <mark>Keerthana</mark> has paid for both”</p>
+    </div>
+    <div class="paper pay" style="--at:9/13" data-line="85">
+      <p class="paper-top title-3"><span><mark>KEERTHANA PATIL</mark></span><span class="num">₹598</span></p>
+      <p class="caption-2 quiet">Bank statement, line 85</p>
+      <p class="verdict caption-1"><i class="ic ok" data-ic="check-circle"></i>One payment covers both</p>
+    </div>
+    <div class="paper slip" style="--at:10/13" data-to="79">
+      <p class="paper-top title-3"><span>Pranav Kulkarni</span><span class="num">₹299</span></p>
+      <p class="body-6">Typed reference <span class="mono">635127006<mark>43</mark>3</span></p>
+    </div>
+    <div class="paper pay" style="--at:1/5" data-line="79">
+      <p class="paper-top title-3"><span>PRANAV KULKARNI</span><span class="num">₹299</span></p>
+      <p class="body-6">Bank reference <span class="mono">635127006<mark>34</mark>3</span></p>
+      <p class="verdict caption-1"><i class="ic ok" data-ic="check-circle"></i>Two digits were swapped</p>
+    </div>
+  </figure>
+</div></section>
 
-  <section class="tagline wrap"><p class="heading-2" id="tagline">500 sign ups.<br>One bank statement.<br>Every rupee accounted for.</p></section>
+<section class="tool" id="match" aria-labelledby="match-h">
+  <div class="desk wrap" id="desk"><h2 class="heading-3" id="match-h">Match a fest</h2><noscript><p class="body-3">This tool needs JavaScript. You can also run it from the terminal, as the readme explains.</p></noscript></div>
+</section>
 
-  <section class="wrap" id="how" aria-labelledby="how-h">
-    <h2 class="heading-3" id="how-h">How it works</h2>
-    <ol class="steps">
-      <li><h3 class="heading-6">Code settles what the files prove</h3><p class="body-3">The right reference, a slip of one digit, a phone number, a full name that fits one person. No AI is involved.</p></li>
-      <li><h3 class="heading-6">The agent reads the notes</h3><p class="body-3">“Papa paid”, a nickname, two part payments, a name in Hindi or Kannada. It also knows that “will pay tomorrow” is not a payment.</p></li>
-      <li><h3 class="heading-6">A checker tests every suggestion</h3><p class="body-3">The money must add up, the payment must be free, and the quoted words must be in the note. If not, it is refused.</p></li>
-      <li><h3 class="heading-6">You say yes or no</h3><p class="body-3">Anything that rests on a note waits for you, next to the statement line. So do shared payments and short ones.</p></li>
-    </ol>
-  </section>
+<section class="ink"><div class="wrap"><p class="heading-1" id="tagline">500 sign ups.<br>One bank statement.<br>Every rupee accounted for.</p></div></section>
 
-  <section class="wrap" id="questions" aria-labelledby="faq-h">
-    <h2 class="heading-3" id="faq-h">Questions</h2>
+<section class="wrap how" id="how" aria-labelledby="how-h">
+  <h2 class="heading-3" id="how-h">How it works</h2>
+  <ol class="steps">
+    <li>
+      <div><h3 class="heading-6">Code settles what the files prove</h3><p class="body-3">The right reference, a small typing slip, a phone number, or a full name that fits one person only. No AI is involved.</p></div>
+      <div class="spec"><p class="body-6"><span class="quiet">Student typed</span> <span class="mono">63537520<mark>15</mark>32</span></p><p class="body-6"><span class="quiet">Bank shows</span> <span class="mono">63537520<mark>51</mark>32</span></p></div>
+    </li>
+    <li>
+      <div><h3 class="heading-6">The agent reads the notes</h3><p class="body-3">“Papa paid”, a nickname, two part payments, a name in Hindi or Kannada. A note that says “will pay tomorrow” is not a payment.</p></div>
+      <div class="spec"><p class="body-3" lang="kn">“ಅಮ್ಮ ದುಡ್ಡು ಕಳಿಸಿದ್ದಾರೆ, <mark>ಹೆಸರು ಶಾಂತಿ</mark>”</p><p class="body-6"><span class="quiet">In English</span> <span>Mother sent the money, the name is Shanthi</span></p><p class="body-6"><span class="quiet">Bank shows</span> <span class="mono"><mark>SHANTHI AGARWAL</mark></span></p></div>
+    </li>
+    <li>
+      <div><h3 class="heading-6">A checker tests every suggestion</h3><p class="body-3">It is plain code, so the agent cannot talk its way past it. If one test fails, the suggestion is refused.</p></div>
+      <ul class="spec body-6"><li class="verdict"><i class="ic ok" data-ic="check-circle"></i>The money adds up</li><li class="verdict"><i class="ic ok" data-ic="check-circle"></i>No one else is using the payment</li><li class="verdict"><i class="ic ok" data-ic="check-circle"></i>The quoted words are in the note</li></ul>
+    </li>
+    <li>
+      <div><h3 class="heading-6">You say yes or no</h3><p class="body-3">Anything that rests on a note waits for you, next to the bank line. So do shared payments and short ones.</p></div>
+      <ul class="spec body-6"><li class="verdict"><i class="cell" data-s="waiting"></i>Waits for you</li><li class="verdict"><i class="cell" data-s="matched"></i>Paid, once you say yes</li></ul>
+    </li>
+  </ol>
+</section>
+
+<section class="wrap faq-wrap" id="questions" aria-labelledby="faq-h">
+  <h2 class="heading-3" id="faq-h">Questions</h2>
     <div class="faq">
       <details><summary class="title-2">Which files do I need?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">Two CSV files: the sign up sheet from your form, and the bank statement for those days. In Google Sheets or Excel, choose download as CSV. The sheet needs a name, an amount and the payment reference the student typed.</p></details>
       <details><summary class="title-2">Can the AI invent a match?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">It cannot mark anyone as paid. It can only suggest a payment and quote the student’s note, and the checker refuses it if the money does not add up, the payment is taken, or the quote is not in the note. What passes still waits for your yes.</p></details>
@@ -82,10 +115,10 @@
     </div>
   </section>
 
-  <section class="wrap last"><h2 class="heading-3">Have a statement to check?</h2><p class="body-3">Try it on the sample first, then use your own files.</p><button class="btn button-md" type="button" id="last-start">Match a sample fest</button></section>
+<section class="band"><div class="wrap last"><h2 class="heading-2">Have a statement to check?</h2><div class="acts"><button class="btn button-md" type="button" id="last-start">Match a sample fest</button><p class="body-2">Try the sample first, then use your own files.</p></div></div></section>
 </main>
 
-<footer class="foot wrap"><p class="caption-2">PaidProof. Every sample student and payment is made up.</p><nav aria-label="Footer"><a class="caption-1" href="/privacy.html">Privacy and terms</a><a class="caption-1" href="https://github.com/RachanaB5/paidproof">Code</a></nav></footer>
+<footer class="band"><div class="foot wrap"><p class="caption-2">PaidProof. Every sample student and payment is made up.</p><nav aria-label="Footer"><a class="caption-1" href="/privacy.html">Privacy and terms</a><a class="caption-1" href="https://github.com/RachanaB5/paidproof">Code</a></nav></div></footer>
 <script type="module" src="/src/main.js"></script>
 </body>
 </html>
