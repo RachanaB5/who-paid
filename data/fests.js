@@ -2,7 +2,7 @@
 // Phone numbers start with 5, which no Indian mobile number does, so none can belong to anyone.
 // Any seed gives a new fest with its true answers. The agent never sees the answers.
 
-function dice(seed) {
+export function dice(seed) {
   let a = seed >>> 0;
   const next = () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   return { next, int: (lo, hi) => lo + Math.floor(next() * (hi - lo + 1)), pick: (list) => list[Math.floor(next() * list.length)], shuffle(list) { const l = [...list]; for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(next() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; } };
@@ -57,7 +57,7 @@ const csv = (rows, sep = ",") => rows.map((r) => r.map((c) => { const s = String
 const p2 = (n) => String(n).padStart(2, "0");
 const MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
 
-function build({ seed, clean, kinds, passes, start, days, style }) {
+export function build({ seed, clean, kinds, passes, start, days, style }) {
   const d = dice(seed);
   const say = (kind, x) => d.pick(SAID[style ?? d.pick(["first", "second"])][kind](x));
   const used = new Set();
@@ -203,7 +203,7 @@ const hm = (t) => `${p2(t.getHours())}:${p2(t.getMinutes())}:00`;
 const balances = (payments, open) => { let b = open; return payments.map((p) => (b += p.credit ? p.amount : -p.amount)); };
 
 // Practice fest 1: a Google Form style sheet and a statement with separate debit and credit columns.
-function sheetOne({ signups, payments }) {
+export function sheetOne({ signups, payments }) {
   const bal = balances(payments, 21840.5);
   return {
     signups: csv([["Timestamp", "Full name", "Phone", "Pass", "Amount", "UPI transaction ID", "Anything we should know?"], ...signups.map((s) => [`${dmy(s.time)} ${hm(s.time)}`, s.name, s.phone, s.pass.name, s.pass.fee, s.reference, s.note])]),
