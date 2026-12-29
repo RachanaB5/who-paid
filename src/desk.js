@@ -4,7 +4,7 @@ import { Ledger } from "../lib/ledger.js";
 import { reportOf } from "../lib/report.js";
 import { reportCsv } from "../lib/export.js";
 import { rupees } from "../lib/text.js";
-import { ledgerFrom } from "../lib/saved.js";
+import { finishedBatches, ledgerFrom } from "../lib/saved.js";
 import { score } from "../lib/score.js";
 import { makeFest } from "../data/fests.js";
 import { ic } from "./icons.js";
@@ -21,7 +21,7 @@ export const CASES = {
 
 export function startDesk(root) {
   let run = fresh(), stop, view = "person", chosen = null, shown = 60, find = "", feed = [], message = "", model = null;
-  let book = null, ledger = null, cells = new Map();
+  let book = null, ledger = null, cells = new Map(), before = -1;
 
   function fresh(size = "practice", seed) { return { stage: "ready", ...sampleFiles(size, seed), saved: null, decisions: [], refused: [], choices: [] }; }
   function sampleFiles(size, seed) { const f = makeFest(size, seed); return { source: { size, seed: seed ?? null }, files: f.files, names: { signups: "sample signups.csv", statement: "sample statement.csv" }, columns: null }; }
@@ -37,6 +37,7 @@ export function startDesk(root) {
 
   // ---- running
   async function go() {
+    before = run.saved ? finishedBatches(run.saved.checkpoint).size : -1;
     stop = new AbortController(); run.stage = "running"; message = ""; feed = []; draw();
     let ended = false;
     try {
@@ -57,7 +58,11 @@ export function startDesk(root) {
   function hear(m) {
     if (m.type === "save") { run.saved = m.state; remember(); return false; }
     if (m.type === "step") { step(m); return false; }
-    if (m.type === "more") { go(); return true; }
+    if (m.type === "more") {
+      const now = run.saved ? finishedBatches(run.saved.checkpoint).size : 0;
+      if (now > before) go(); else { run.stage = "stopped"; message = "The AI model is very slow right now. Your progress is saved, so wait a few minutes and carry on."; remember(); draw(); }
+      return true;
+    }
     if (m.type === "columns") { run.stage = "columns"; run.columns = m.read.columns; message = ""; draw(); return true; }
     if (m.type === "error") { run.stage = run.saved ? "stopped" : "failed"; message = m.error; remember(); draw(); return true; }
     Object.assign(run, { stage: "done", saved: null, decisions: m.decisions, refused: m.refused, columns: m.columns, modelUsed: m.modelUsed }); view = "person"; chosen = null; shown = 60; remember(); draw(); return true;
@@ -76,12 +81,10 @@ export function startDesk(root) {
   const button = (label, onclick, { plain, icon, ...rest } = {}) => h("button", { type: "button", class: `btn button-md${plain ? " btn--plain" : ""}`, onclick, ...rest }, icon && ic(icon), label);
   const linkBtn = (label, onclick, icon) => h("button", { type: "button", class: "link button-sm", onclick }, icon && ic(icon), label);
 
-  function grid(report) {
+  function grid() {
     cells = new Map();
     const box = h("div", { class: "cells", role: "img", "aria-label": `One square for each of the ${book.payments.length} payments on the statement` });
-    const state = new Map(report?.payments.map((p) => [p.line, p.rows.length ? "matched" : p.waiting.length ? "waiting" : "extra"]));
-    for (const p of book.payments) { const c = h("i", { class: "cell", title: `Line ${p.line}, ${p.payer}, ${rupees(p.amount)}` }); c.dataset.s = state.get(p.line) ?? "open"; cells.set(p.line, c); box.append(c); }
-    if (report) box.addEventListener("click", (e) => { const p = report.payments.find((x) => cells.get(x.line) === e.target); if (!p) return; const row = p.rows[0] ?? p.waiting[0]; if (row) openRow(report.signups.find((s) => s.row === row)); else { view = "extra"; chosen = `l${p.line}`; shown = 9999; draw(); } });
+    for (const p of book.payments) { const c = h("i", { class: "cell", title: `Line ${p.line}, ${p.payer}, ${rupees(p.amount)}`, "data-s": "open" }); cells.set(p.line, c); box.append(c); }
     return box;
   }
   const key = (items) => h("ul", { class: "key caption-2" }, items.map(([s, label, value]) => h("li", {}, h("i", { class: "cell" + (s ? "" : " none"), "data-s": s ?? "" }), h("span", {}, label), value && h("strong", { class: "num" }, value))));
@@ -147,16 +150,16 @@ export function startDesk(root) {
   function columns() {
     let read; try { read = readColumns(run.files, run.columns ?? undefined); } catch { run.stage = "ready"; return ready(); }
     const pick = (kind, fields, needed) => h("fieldset", { class: "slot" }, h("legend", { class: "title-3" }, kind === "signups" ? "Sign up sheet" : "Bank statement"),
-      Object.entries(fields).map(([f, what]) => { const sel = h("select", { id: `c-${kind}-${f}`, class: "body-6", onchange: () => { run.columns = structuredClone(read.columns); if (sel.value === "") delete run.columns[kind][f]; else run.columns[kind][f] = Number(sel.value); draw(); document.getElementById(`c-${kind}-${f}`)?.focus(); } }, h("option", { value: "" }, needed.includes(f) ? "Choose a column" : "Not in this file"), read.headers[kind].map((name, i) => h("option", { value: String(i), selected: read.columns[kind][f] === i }, name || `Column ${i + 1}`))); return h("div", { class: "field" }, h("label", { class: "caption-1", for: `c-${kind}-${f}` }, what[0].toUpperCase() + what.slice(1)), sel); }),
+      Object.entries(fields).map(([f, what]) => { const sel = h("select", { id: `c-${kind}-${f}`, class: "body-6", onchange: () => { run.columns = structuredClone(read.columns); if (sel.value === "") delete run.columns[kind][f]; else run.columns[kind][f] = Number(sel.value); draw(); } }, h("option", { value: "" }, needed.includes(f) ? "Choose a column" : "Not in this file"), read.headers[kind].map((name, i) => h("option", { value: String(i), selected: read.columns[kind][f] === i }, name || `Column ${i + 1}`))); return h("div", { class: "field" }, h("label", { class: "caption-1", for: `c-${kind}-${f}` }, what[0].toUpperCase() + what.slice(1)), sel); }),
       read.problems[kind].map((p) => h("p", { class: "note body-6" }, ic("warning-circle"), p)));
     return [h("p", { class: "body-3" }, "Some columns could not be recognised. Choose what each one holds."), h("div", { class: "slots" }, pick("signups", SIGNUP_FIELDS, ["name", "amount", "reference"]), pick("statement", STATEMENT_FIELDS, ["details", "date", "credit"])),
       h("div", { class: "bar" }, h("p", { class: "body-6 quiet" }, hasProblems(read) ? "" : "Both files can be read now."), h("div", { class: "acts" }, linkBtn("Start over", over), button("Start matching", go, { disabled: hasProblems(read) })))];
   }
 
-  function openRow(s) { view = s.status; chosen = `r${s.row}`; shown = 9999; find = ""; draw(); root.querySelector(".proof")?.scrollIntoView({ block: "nearest" }); }
   function done() {
     readBook(); if (!book) { run.stage = "columns"; return columns(); }
     const report = settle(), { totals: t, counts: c } = report;
+    if (view === "person" && !c.person && !run.choices.length) view = "matched";
     const extra = report.payments.filter((p) => !p.rows.length && !p.waiting.length);
     const tabs = [["person", "For you to check", c.person], ["matched", "Paid", c.matched], ["not_found", "No payment found", c.notFound], ["extra", "Money with no sign up", extra.length]];
     const list = view === "extra" ? extra.map((p) => ({ id: `l${p.line}`, title: p.payer, side: rupees(p.amount), sub: p.twiceOf ? `Same payer and amount as line ${p.twiceOf}` : `Line ${p.line}, ${p.date}`, icon: "coins", p }))
@@ -167,7 +170,7 @@ export function startDesk(root) {
     const now = wanted.find((x) => x.id === chosen);
     const proof = h("div", { class: "proof" }, now ? proofFor({ item: now, book, report, files: run.files, decide, reopen: now.s?.by === "person" && run.choices.some((x) => x.rows.includes(now.s.row)) ? () => { run.choices = run.choices.filter((x) => !x.rows.includes(now.s.row)); remember(); view = "person"; draw(); } : null }) : h("p", { class: "body-3 quiet empty" }, find ? "No student with that name in this list." : view === "person" ? "Nothing left for you to check." : "Nothing in this list."));
     const narrow = matchMedia("(max-width: 899px)").matches;
-    const items = h("ul", { class: "list" }, wanted.slice(0, shown).map((x) => h("li", {}, h("button", { type: "button", class: "item", "aria-pressed": String(x.id === chosen), onclick: () => { chosen = x.id; draw(); root.querySelector(`[data-id="${x.id}"]`)?.focus({ preventScroll: true }); }, "data-id": x.id }, ic(x.icon, view), h("span", { class: "item-main" }, h("span", { class: "title-4" }, x.title), h("span", { class: "caption-2 quiet" }, x.sub)), h("span", { class: "caption-1 num" }, x.side)), narrow && x.id === chosen && proof)),
+    const items = h("ul", { class: "list" }, wanted.slice(0, shown).map((x) => h("li", {}, h("button", { type: "button", class: "item", "aria-pressed": String(x.id === chosen), onclick: () => { chosen = x.id; draw(); }, "data-id": x.id }, ic(x.icon, view), h("span", { class: "item-main" }, h("span", { class: "title-4" }, x.title), h("span", { class: "caption-2 quiet" }, x.sub)), h("span", { class: "caption-1 num" }, x.side)), narrow && x.id === chosen && proof)),
       wanted.length > shown && h("li", {}, linkBtn(`Show ${Math.min(60, wanted.length - shown)} more`, () => { shown += 60; draw(); })));
     const truth = answers(), marks = truth && score(report, truth);
     const seg = (s, n) => n > 0 && h("i", { "data-s": s, style: `flex-grow:${n}` });
@@ -184,10 +187,12 @@ export function startDesk(root) {
   function decide(choice) { run.choices.push(choice); chosen = null; remember(); draw(); root.querySelector(".item[aria-pressed=true]")?.focus({ preventScroll: true }); }
 
   function draw() {
-    const y = root.querySelector(".list")?.scrollTop ?? 0;
+    const y = root.querySelector(".list")?.scrollTop ?? 0, had = root.contains(document.activeElement) ? document.activeElement : null;
+    const name = (el) => el.id || el.dataset.id || el.getAttribute("aria-label") || el.firstChild?.textContent || el.textContent;
     const screen = { ready, failed: ready, running, stopped: running, columns, done }[run.stage]();
     root.replaceChildren(...screen.flat().filter(Boolean)); root.dataset.stage = run.stage;
     const l = root.querySelector(".list"); if (l) l.scrollTop = y;
+    if (had) [...root.querySelectorAll(had.tagName)].find((el) => name(el) === name(had))?.focus({ preventScroll: true });
   }
   function sample() { if (run.stage !== "running" && !(run.stage === "ready" && run.source)) over(); if (!run.source) run = fresh(); document.getElementById("match").scrollIntoView(); if (run.stage === "ready") { draw(); go(); } }
   function own() { if (run.stage === "running") return; if (run.source || run.stage !== "ready") { run = { ...fresh(), source: null, files: { signups: "", statement: "" }, names: {} }; message = ""; draw(); } }

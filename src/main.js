@@ -22,7 +22,3 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObse
   new IntersectionObserver(([e], me) => { if (e.isIntersecting) { me.disconnect(); words.forEach((w, i) => setTimeout(() => w.classList.add("on"), 90 * i)); } }, { rootMargin: "0px 0px -30% 0px" }).observe(tag);
 }
 
-// The link for the section on screen is marked in the menu
-const links = [...document.querySelectorAll(".nav-links a")];
-const spy = new IntersectionObserver((list) => { for (const e of list) { const a = links.find((l) => l.hash === `#${e.target.id}`); if (e.isIntersecting) a?.setAttribute("aria-current", "true"); else a?.removeAttribute("aria-current"); } }, { rootMargin: "-45% 0px -50% 0px" });
-for (const id of ["match", "how", "questions"]) spy.observe(document.getElementById(id));

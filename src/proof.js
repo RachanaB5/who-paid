@@ -62,5 +62,5 @@ export function proofFor({ item, book, report, files, decide, reopen }) {
   return [h("h3", { class: "heading-6" }, title), s.reason && h("p", { class: "body-3" }, s.reason), people.map(sheet),
     lines.map((p) => { const used = !free.includes(p); return h("div", { class: "option" }, h("p", { class: "caption-1 quiet" }, `Bank statement, line ${p.line}, ${rupees(p.amount)}`), block(p, student),
       used ? h("p", { class: "caption-2 quiet" }, "This payment is already matched to someone else.") : h("div", { class: "acts" }, people.length > 1 && p.amount === due && say("It pays for all of them", people.map((x) => x.row), p.line), people.map((x) => say(people.length > 1 ? `It is ${x.name}’s` : p.amount === x.due ? "Yes, this is theirs" : "Accept this amount", [x.row], p.line, people.length > 1 && p.amount === due)))); }),
-    h("div", { class: "acts" }, say(people.length > 1 ? "None of them paid" : "Mark as not paid", people.map((x) => x.row), null, true), spare.length > 0 && select)];
+    h("div", { class: "acts" }, say(people.length > 2 ? "None of them paid" : people.length === 2 ? "Neither of them paid" : "Mark as not paid", people.map((x) => x.row), null, true), spare.length > 0 && select)];
 }

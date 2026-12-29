@@ -23,7 +23,7 @@
 .caption-1 { font-size: 14px; line-height: 20px; font-weight: 500 } .caption-2 { font-size: 14px; line-height: 20px; font-weight: 400 }
 
 * { box-sizing: border-box; margin: 0 }
-html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: var(--s-900); -webkit-text-size-adjust: 100% }
+html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: var(--s-200); -webkit-text-size-adjust: 100% }
 body { overflow-x: clip; background: var(--bg); color: var(--ink); font-family: "Manrope Variable", sans-serif; -webkit-font-smoothing: antialiased }
 h1, h2, h3, .tagline p { text-wrap: balance; overflow-wrap: break-word; min-width: 0 } p { text-wrap: pretty }
 ul, ol, dl { list-style: none; padding: 0 } button, select, input { font-family: inherit; color: inherit } a { color: inherit } dd { margin: 0 }
@@ -43,17 +43,17 @@ mark { background: var(--mark); color: var(--mark-ink); border-radius: 2px; padd
 .btn:active, .link:active, .tab:active, .icon-btn:active { transform: scale(.98) }
 @media (hover: hover) and (pointer: fine) { .btn:hover:not(:disabled) { background: var(--action-hover) } .btn--plain:hover:not(:disabled) { background: var(--border) } .link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px } }
 
-.nav { position: sticky; top: var(--s-200); z-index: 20; display: flex; align-items: center; gap: var(--s-300); width: fit-content; margin: var(--s-200) auto 0; padding: var(--s-75) var(--s-200); border: 1px solid var(--border); border-radius: 16px; background: var(--bar); backdrop-filter: blur(16px) }
+.nav { position: relative; z-index: 20; display: flex; align-items: center; gap: var(--s-300); width: fit-content; margin: var(--s-200) auto 0; padding: var(--s-75) var(--s-200); border: 1px solid var(--border); border-radius: 16px; background: var(--bar); backdrop-filter: blur(16px) }
 .brand { display: inline-flex; align-items: center; gap: var(--s-75); min-height: 40px; text-decoration: none; font-weight: 600 }
 .nav-links { display: flex; gap: var(--s-50) } .nav-links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--s-100); border-radius: 8px; color: var(--ink-2); text-decoration: none; transition: color var(--tint), background-color var(--tint) }
-.nav-links a:hover, .nav-links a[aria-current] { color: var(--ink) } .nav-links a[aria-current] { background: var(--surface-2) }
+.nav-links a:hover { color: var(--ink); background: var(--surface-2) }
 .menu-btn { display: none; position: relative; width: 44px; height: 44px; border: 0; border-radius: 8px; background: none; cursor: pointer }
 .menu-btn span { position: absolute; left: 12px; top: 21px; width: 20px; height: 2px; border-radius: 2px; background: currentColor; transition: transform var(--move) } .menu-btn span:first-child { transform: translateY(-4px) } .menu-btn span:last-child { transform: translateY(4px) }
 .menu-btn[aria-expanded="true"] span:first-child { transform: rotate(45deg) } .menu-btn[aria-expanded="true"] span:last-child { transform: rotate(-45deg) }
 .menu { position: fixed; inset: 0; z-index: 15; display: flex; align-items: center; padding: var(--s-300); background: var(--bar); backdrop-filter: blur(24px) } .menu nav { display: grid; gap: var(--s-300) } .menu a { text-decoration: none; animation: rise var(--move) backwards } .menu a:nth-child(2) { animation-delay: 60ms } .menu a:nth-child(3) { animation-delay: 120ms }
 @keyframes rise { from { opacity: 0; transform: translateY(24px) } } .menu-open { overflow: hidden }
 
-section { padding-block: var(--s-700) }
+section { padding-block: var(--s-700) } #match { padding-top: var(--s-300) }
 .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: var(--s-700); padding-block: var(--s-700) }
 .hero h1, .lede { max-width: 680px } .hero h1 { background: linear-gradient(90deg, var(--grad-a), var(--grad-b)); background-clip: text; -webkit-background-clip: text; color: transparent; padding-bottom: var(--s-50) }
 .lede { margin-top: var(--s-300); color: var(--ink-2); max-width: 560px } .hero-act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-75) var(--s-300); margin: var(--s-400) 0 var(--s-100) }
