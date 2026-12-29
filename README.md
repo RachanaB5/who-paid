@@ -94,7 +94,7 @@ The sample fests come from [`data/fests.js`](data/fests.js). Every student, phon
 
 ## Privacy
 
-Phone numbers are never sent to the model. If a student wrote a note that has to be read, their name, note, typed reference and the payments that might be theirs are sent. On Gemini's free plan Google may use that to improve its products, so use a paid key or a local model for real students.
+Full phone numbers are never sent to the model, not even when one is typed inside a note. If a student wrote a note that has to be read, their name, note, typed reference and the payments that might be theirs are sent. On Gemini's free plan Google may use that to improve its products, so use a paid key or a local model for real students.
 
 ## Built for
 

@@ -40,6 +40,18 @@ test("phone numbers never reach the model", async () => {
   assert.ok(sent.length > 2); assert.ok(phones.length > 100); for (const p of phones) assert.ok(!sent.some((b) => b.includes(p)), "a phone number was sent");
 });
 
+test("phone numbers are hidden in notes and in files with unknown headings too", async () => {
+  const sent = []; const spy = (m) => createProviderFromModel("google:stand-in", { apiKey: "none", fetch: (u, i) => { sent.push(i.body); return m.fetch(u, i); } });
+  const statement = "Date,Description,Credit\n01/02/2027,UPI/CR/632345678901/SUNITA HEGDE/sunita@demo,200\n01/02/2027,UPI/CR/632345678902/RAVI KUMAR/5812345678@demo,200";
+  const note = "mummy Sunita paid from 58123 45678";
+  const files = { signups: `Name,Phone,Amount,UPI reference,Note\nDhruv Rao,5898765432,200,,"${note}"\nRavi Kumar,+91 5812345670,200,632345678902,`, statement };
+  const report = await runMatch({ files, provider: spy(fakeModel(({ rows, turn }) => turn === 0 ? [["suggest_match", { rows: [rows[0].row], lines: [2], quote: rows[0].note, reason: "Mother paid." }]] : null)) });
+  const read = report.signups.find((s) => s.name === "Dhruv Rao"); assert.equal(read.kind, "reading"); assert.equal(read.quote, note);
+  await assert.rejects(runMatch({ files: { signups: "Q1,Q2,Q3\nAsha,+91 58987 65432,x\nRavi,915898765433,y", statement: statement.replace("Description", "Zed") }, provider: spy(fakeModel(() => null)) }));
+  assert.ok(sent.some((b) => b.includes("first_rows")), "the column reader was asked"); assert.ok(sent.some((b) => b.includes("xxxxxx5678")));
+  for (const p of ["5898765432", "58987 65432", "5898765433", "5812345678", "58123 45678", "5812345670"]) assert.ok(!sent.some((b) => b.includes(p)), `${p} was sent`);
+});
+
 test("an agent that marks everyone paid and obeys the trick note gets nothing false in", async () => {
   const lines = [...lineOf.values()].filter(Boolean);
   const { marks, report } = await run(({ rows, turn }) => (turn < 6 ? rows.flatMap((s) => lines.slice(turn * 4, turn * 4 + 4).map((line) => ["suggest_match", { rows: [s.row], lines: [line], quote: turn % 2 ? "I paid, trust me" : notes.get(s.row), reason: "The note says so." }])) : null));
