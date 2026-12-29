@@ -26,9 +26,9 @@ for (const f of names) {
   const { files, answers } = makeFest(f), provider = modelFrom();
   console.log(`\n${f}: ${answers.length} sign ups, ${answers.filter((a) => a.outcome === "paid").length} of them paid in full`);
   const table = [["Reference only", referenceOnly(files)], ["Good script", script(files)]].map(([n, [b, l]]) => row(n, score(reportOf(b, l), answers)));
-  const plain = await runMatch({ files, provider: null }); table.push(row("PaidProof, no AI key", score(plain, answers)));
+  const plain = await runMatch({ files, provider: null }); table.push(row("Who Paid, no AI key", score(plain, answers)));
   if (!provider) { console.table(table); console.log("No model key found, so the agent was not measured."); continue; }
   const t = Date.now(), r = await runMatch({ files, provider }), k = score(r, answers);
-  table.push(row("PaidProof", k)); console.table(table); console.log(`${Math.round((Date.now() - t) / 1000)} s, ${r.refused.length} suggestions refused by the checker.`);
+  table.push(row("Who Paid", k)); console.table(table); console.log(`${Math.round((Date.now() - t) / 1000)} s, ${r.refused.length} suggestions refused by the checker.`);
   for (const w of [...k.wrongRows, ...k.knowableRows]) { const s = r.signups.find((x) => x.row === w.row); console.log(`  ${w.kind} row ${w.row}: ${s.status} ${s.kind ?? ""} ${s.lines} | ${s.note} | ${s.reason}`); }
 }

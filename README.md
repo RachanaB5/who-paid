@@ -1,4 +1,4 @@
-# PaidProof
+# Who Paid
 
 Match college fest sign ups to the UPI payments on a bank statement, ask the students who are not clear, and see the proof behind every match.
 
@@ -25,8 +25,8 @@ Stop it at any point, while matching, writing or reading answers, even with `kil
 You need Node 22.18 or newer.
 
 ```bash
-git clone https://github.com/RachanaB5/paidproof
-cd paidproof
+git clone https://github.com/RachanaB5/who-paid
+cd who-paid
 npm install
 cp .env.example .env.local   # paste a Gemini key, free at https://aistudio.google.com/apikey
 npm run dev                  # http://localhost:5191
@@ -38,11 +38,11 @@ From the terminal, with your own two CSV files:
 npm run match -- signups.csv statement.csv
 ```
 
-Press Ctrl C halfway, run the same command again, and it carries on. The result is saved as `paidproof-report.csv`.
+Press Ctrl C halfway, run the same command again, and it carries on. The result is saved as `who-paid-report.csv`.
 
 Without a key it still runs, with plain rules in place of the agent, and it says so.
 
-Any model Omega can reach works. Set `PAIDPROOF_MODEL`, for example `anthropic:...`, `openai:...` or `ollama:...`, and that vendor's key.
+Any model Omega can reach works. Set `WHOPAID_MODEL`, for example `anthropic:...`, `openai:...` or `ollama:...`, and that vendor's key.
 
 ## How it avoids making things up
 
@@ -81,7 +81,7 @@ Three workflows run on [Omega](https://www.npmjs.com/package/@future-agi/omega-c
 - **Ask:** plan who to ask, write the messages in small groups, stop at an approval step, and send only what the organiser approved.
 - **Look again:** the same map step, only for students with something new.
 
-Each finished group is saved before the next one starts. The terminal version saves to `.paidproof/`. The website sends each save to the browser, so the files are never stored on the server.
+Each finished group is saved before the next one starts. The terminal version saves to `.whopaid/`. The website sends each save to the browser, so the files are never stored on the server.
 
 ### Future AGI
 
@@ -89,7 +89,7 @@ Set `FI_API_KEY` and `FI_SECRET_KEY`, and Omega sends every run to Future AGI as
 
 ### Putting it online
 
-Approved messages and answers need a small store that lasts between requests. On your own computer that is a file in `.paidproof/`. On a host such as Vercel, add any Redis with a REST address and set `KV_REST_API_URL` and `KV_REST_API_TOKEN`, or `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN`. Without one the site still matches, and answers can be pasted in by hand.
+Approved messages and answers need a small store that lasts between requests. On your own computer that is a file in `.whopaid/`. On a host such as Vercel, add any Redis with a REST address and set `KV_REST_API_URL` and `KV_REST_API_TOKEN`, or `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN`. Without one the site still matches, and answers can be pasted in by hand.
 
 ## Tests
 
@@ -97,7 +97,7 @@ Approved messages and answers need a small store that lasts between requests. On
 npm test                 # the checker, the agent loop with a stand in model, messages, answers, resuming, the endpoints
 npm run attack           # the lying agent
 npm run attack:replies   # the lying students
-npm run measure          # reference only, a good script, and PaidProof, marked against true answers
+npm run measure          # reference only, a good script, and Who Paid, marked against true answers
 npm run round            # the whole job, from the first match to the next fest
 ```
 
@@ -111,10 +111,10 @@ The sample fests come from [`data/fests.js`](data/fests.js). Every student, phon
 |---|---|---|---|---|---|---|
 | Large, 505 sign ups | Reference only | 374 | 0 | 0 | 0 | 131 |
 | | A good script | 442 | 6 | 0 | 0 | 57 |
-| | PaidProof, no AI key | 423 | 0 | 11 | 2 | 69 |
+| | Who Paid, no AI key | 423 | 0 | 11 | 2 | 69 |
 | Unseen, 79 sign ups | Reference only | 41 | 0 | 0 | 0 | 38 |
 | | A good script | 60 | 4 | 0 | 0 | 15 |
-| | PaidProof, no AI key | 58 | 0 | 2 | 2 | 17 |
+| | Who Paid, no AI key | 58 | 0 | 2 | 2 | 17 |
 
 "Settled right" counts students matched to the right payment and students correctly marked as not paid.
 

@@ -8,9 +8,9 @@ import { createServer } from "node:http";
 import { filesOf } from "./helpers.mjs";
 import { finishedBatches } from "../lib/saved.js";
 
-process.env.PAIDPROOF_SLOW_MS = "300"; const dir = mkdtempSync(join(tmpdir(), "box-")); process.env.PAIDPROOF_MAIL = join(dir, "mail.json"); after(() => rmSync(dir, { recursive: true }));
+process.env.WHOPAID_SLOW_MS = "300"; const dir = mkdtempSync(join(tmpdir(), "box-")); process.env.WHOPAID_MAIL = join(dir, "mail.json"); after(() => rmSync(dir, { recursive: true }));
 const { respond, respondBox } = await import("../lib/handler.js");
-for (const k of ["GEMINI_API_KEY", "PAIDPROOF_MODEL"]) delete process.env[k];
+for (const k of ["GEMINI_API_KEY", "WHOPAID_MODEL"]) delete process.env[k];
 async function serve(options, fn) {
   const server = createServer((req, res) => { const parts = []; req.on("data", (c) => parts.push(c)); req.on("end", () => { let body = null; try { body = JSON.parse(Buffer.concat(parts)); } catch { /* bad on purpose */ } (req.url === "/api/box" ? respondBox : respond)(req, res, body, options); }); });
   await new Promise((ok) => server.listen(0, "127.0.0.1", ok));

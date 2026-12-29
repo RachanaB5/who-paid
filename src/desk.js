@@ -269,7 +269,7 @@ export function startDesk(root) {
     ];
   }
 
-  const save = (report) => { const a = h("a", { href: URL.createObjectURL(new Blob(["\ufeff" + reportCsv(report)], { type: "text/csv" })), download: "paidproof report.csv" }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
+  const save = (report) => { const a = h("a", { href: URL.createObjectURL(new Blob(["\ufeff" + reportCsv(report)], { type: "text/csv" })), download: "who paid report.csv" }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
   const whyPaid = (s) => (s.kind === "cash" ? "You said they paid in cash" : s.by === "person" ? (s.quote ? "You said yes to this" : "You matched this") : s.clues.find((x) => x.kind !== "name")?.text ?? s.clues[0]?.text ?? "Matched");
   const about = (s) => (s.status === "matched" ? whyPaid(s) : waits(s.row) ? "Asked, no answer yet" : s.kind === "promised" ? (s.late ? "Promised to pay, not here yet" : "Says they have not paid yet") : s.status === "not_found" ? (s.by === "person" ? "You marked this" : "Nothing on the statement fits") : s.kind === "reading" ? `Suggested: ${list2(s.lines.map((l) => book.byLine.get(l).payer))}` : CASES[s.kind] ?? CASES.unclear);
 

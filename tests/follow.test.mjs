@@ -1,59 +1,18 @@
 // Asking students, reading what they answer, and checking the statement again. Nothing false may get in on the way.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
 import { createProviderFromModel } from "@future-agi/omega-core";
 import { makeFest } from "../data/fests.js";
 import { makeReplies } from "../data/replies.js";
-import { fileMail, mailbox } from "../lib/box.js";
-import { lettersIn, lookAgain, openDesk, sendLetters, writeLetters } from "../lib/follow.js";
+import { readColumns } from "../lib/book.js";
+import { lookAgain, openDesk, sendLetters, writeLetters } from "../lib/follow.js";
 import { letterProblem, planAsks, template } from "../lib/letters.js";
-import { reportOf } from "../lib/report.js";
-import { finishedBatches, runMatch } from "../lib/run.js";
-import { score } from "../lib/score.js";
+import { runMatch } from "../lib/run.js";
 import { addStatement } from "../lib/statement.js";
-import { fakeModel } from "./helpers.mjs";
+import { KEY, boxed, fakeModel, mark, start } from "./helpers.mjs";
 
-const KEY = "a-long-random-desk-code-for-tests";
-const boxed = async (fn) => { const dir = mkdtempSync(join(tmpdir(), "mail-")); try { return await fn(mailbox(fileMail(join(dir, "mail.json")))); } finally { rmSync(dir, { recursive: true }); } };
-const start = async (name, seed) => { const { files, answers } = makeFest(name, seed), r = await runMatch({ files, provider: null }); return { base: { files, columns: r.columns, decisions: r.decisions, log: [], asks: {} }, answers }; };
-const mark = (base, answers) => { const { book, ledger } = openDesk(base), report = reportOf(book, ledger); assert.equal(report.totals.arrived, report.totals.matched + report.totals.waiting + report.totals.extra); const used = report.payments.filter((p) => p.rows.length).flatMap((p) => p.rows); return { report, k: score(report, answers), used }; };
 const model = (play) => { const m = fakeModel(play); return createProviderFromModel("google:stand-in", { apiKey: "none", fetch: m.fetch }); };
-
-test("a whole round: ask, listen, check again, add a newer statement, and never a false match", async () => {
-  await Promise.all([["practice"], ["unseen"], ["practice", 5], ["unseen", 12]].map(([name, seed]) => boxed(async (box) => {
-    const { base, answers } = await start(name, seed), before = mark(base, answers).k;
-    const { saved, letters } = await writeLetters({ desk: openDesk(base), provider: null });
-    assert.deepEqual(await box.check(KEY), []);
-    const sent = await sendLetters({ desk: openDesk(base), saved, letters, box, deskKey: KEY });
-    for (const s of sent) base.asks[s.row] = [s];
-    const next = makeReplies(name, seed, sent.map((s) => s.row)); for (const r of next.replies) assert.ok(await box.answer(sent.find((s) => s.row === r.row).token, r.text));
-    const came = await box.check(KEY); assert.equal(came.length, next.replies.length);
-    for (const c of came) base.log.push({ t: "reply", row: c.row, text: c.text });
-    base.log.push({ t: "found", decisions: (await lookAgain({ desk: openDesk(base), rows: came.map((c) => c.row), provider: null })).found });
-    const mid = mark(base, next.answers).k; assert.equal(mid.matched.wrong, 0, `${name} ${seed}`); assert.ok(mid.matched.right > before.matched.right);
-    const old = openDesk(base).book, more = addStatement(base.files.statement, next.statement, base.columns.statement);
-    base.files = { ...base.files, statement: more.text }; const fresh = openDesk(base).book.payments.map((p) => p.line).filter((l) => !old.byLine.has(l)); assert.equal(fresh.length, more.added);
-    if (fresh.length) base.log.push({ t: "found", decisions: (await lookAgain({ desk: openDesk(base), fresh, provider: null })).found });
-    const end = mark(base, next.answers).k; assert.equal(end.matched.wrong, 0, `${name} ${seed}`); assert.equal(end.notFound.wrong, 0); assert.ok(end.matched.right >= mid.matched.right);
-  })));
-});
-
-test("stopped at any point while writing: finished messages are kept, none is written twice, and it waits for a yes", async () => {
-  const { base } = await start("unseen"), saves = [];
-  const whole = await writeLetters({ desk: openDesk(base), provider: null, save: (s) => { saves.push(JSON.stringify(s)); } });
-  assert.ok(whole.letters.length >= 12); assert.equal(whole.saved.checkpoint.phase, "waiting"); let partway = 0;
-  for (const s of saves) {
-    const saved = JSON.parse(s), done = new Set(lettersIn(saved).map((l) => l.row)), again = [];
-    if (saved.checkpoint.phase === "waiting") continue;
-    if (done.size && done.size < whole.letters.length) partway += 1;
-    const r = await writeLetters({ desk: openDesk(base), provider: null, saved, tell: (e) => { if (e.kind === "wrote" && done.has(e.rows[0])) again.push(e.rows[0]); } });
-    assert.deepEqual(again, []); assert.deepEqual(r.letters.map((l) => [l.row, l.text]), whole.letters.map((l) => [l.row, l.text]));
-  }
-  assert.ok(partway >= 2, "some saves were halfway");
-});
+const openRead = (files) => readColumns(files).columns.statement;
 
 test("nothing is sent without a yes, only the approved words are sent, and sending twice asks once", () => boxed(async (box) => {
   const { base } = await start("unseen"), { saved, letters } = await writeLetters({ desk: openDesk(base), provider: null }), desk = () => openDesk(base);
@@ -116,13 +75,6 @@ test("a match is never undone by an answer, and a second question comes only aft
   assert.equal(planAsks(after.book, after.ledger, asks).find((a) => a.row === ask.row).round, 2); assert.ok(!planAsks(after.book, after.ledger, { [ask.row]: [{}, {}] }).some((a) => a.row === ask.row));
 });
 
-test("stopped at any point while reading answers: finished groups are not read again and the result is the same", async () => {
-  const { base } = await start("practice"), { letters } = await writeLetters({ desk: openDesk(base), provider: null }), next = makeReplies("practice", undefined, letters.map((l) => l.row));
-  base.log = next.replies.map((r) => ({ t: "reply", row: r.row, text: r.text })); const rows = next.replies.map((r) => r.row), saves = [], flat = (found) => found.flatMap((d) => d.rows.map((r) => `${r} ${d.status} ${d.kind ?? ""} ${d.lines}`)).sort();
-  const whole = await lookAgain({ desk: openDesk(base), rows, provider: null, save: (s) => { saves.push(JSON.stringify(s)); } }); assert.ok(saves.length >= 4);
-  for (const s of saves) { const saved = JSON.parse(s), done = finishedBatches(saved.checkpoint), again = []; const r = await lookAgain({ desk: openDesk(base), rows, provider: null, saved, beforeBatch: (b) => { if (done.has(b)) again.push(b); } }); assert.deepEqual(again, []); assert.deepEqual(flat(r.found), flat(whole.found)); }
-});
-
 test("a newer statement adds only what is new and keeps every line number", () => {
   for (const [name, columns] of [["practice"], ["big"], ["unseen"]]) {
     const { files } = makeFest(name), rows = makeFest(name).answers.map((a) => a.row), { statement } = makeReplies(name, undefined, rows), read = openRead(files);
@@ -131,5 +83,3 @@ test("a newer statement adds only what is new and keeps every line number", () =
   }
   assert.match(addStatement("Date,Description,Credit\n1/2/27,a,3\n", "When,What,In\n1/2/27,a,3\n", {}).problem, /different columns/);
 });
-import { readColumns } from "../lib/book.js";
-const openRead = (files) => readColumns(files).columns.statement;

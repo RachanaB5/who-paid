@@ -1,7 +1,16 @@
-import { readFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { Book, readColumns } from "../lib/book.js";
 import { Ledger } from "../lib/ledger.js";
 import { matchSure } from "../lib/exact.js";
+import assert from "node:assert/strict";
+import { makeFest } from "../data/fests.js";
+import { fileMail, mailbox } from "../lib/box.js";
+import { openDesk } from "../lib/follow.js";
+import { reportOf } from "../lib/report.js";
+import { runMatch } from "../lib/run.js";
+import { score } from "../lib/score.js";
 export const FESTS = ["practice", "big", "unseen"];
 const read = (p) => readFileSync(new URL(`../data/${p}`, import.meta.url), "utf8");
 export const filesOf = (f) => ({ signups: read(`${f}/signups.csv`), statement: read(`${f}/statement.csv`) });
@@ -43,3 +52,8 @@ export function attack({ files, answers }, seed) {
   if (new Set(used).size !== used.length) wrong.push("a payment was used twice");
   return { wrong, tried, matched: matches.flatMap((d) => d.rows).length, readings: all.filter((d) => d.kind === "reading").length };
 }
+
+export const start = async (name, seed) => { const { files, answers } = makeFest(name, seed), r = await runMatch({ files, provider: null }); return { base: { files, columns: r.columns, decisions: r.decisions, log: [], asks: {} }, answers }; };
+export const mark = (base, answers) => { const { book, ledger } = openDesk(base), report = reportOf(book, ledger); assert.equal(report.totals.arrived, report.totals.matched + report.totals.waiting + report.totals.extra); const used = report.payments.filter((p) => p.rows.length).flatMap((p) => p.rows); return { report, k: score(report, answers), used }; };
+export const KEY = "a-long-random-desk-code-for-tests";
+export const boxed = async (fn) => { const dir = mkdtempSync(join(tmpdir(), "mail-")); try { return await fn(mailbox(fileMail(join(dir, "mail.json")))); } finally { rmSync(dir, { recursive: true }); } };

@@ -9,13 +9,13 @@ import { modelFrom } from "./lib/agent.js";
 import { rupees } from "./lib/text.js";
 import { reportCsv } from "./lib/export.js";
 
-const [signupsFile, statementFile, outFile = "paidproof-report.csv"] = process.argv.slice(2);
+const [signupsFile, statementFile, outFile = "who-paid-report.csv"] = process.argv.slice(2);
 if (!signupsFile || !statementFile) { console.log("Usage: npm run match -- signups.csv statement.csv [report.csv]"); process.exit(1); }
 const files = { signups: readFileSync(signupsFile, "utf8"), statement: readFileSync(statementFile, "utf8") };
-const store = fileStore(process.env.PAIDPROOF_DIR ?? ".paidproof", fingerprint(files));
+const store = fileStore(process.env.WHOPAID_DIR ?? ".whopaid", fingerprint(files));
 const saved = store.read();
 const provider = modelFrom();
-const pause = Number(process.env.PAIDPROOF_SLOW_MS ?? 0);
+const pause = Number(process.env.WHOPAID_SLOW_MS ?? 0);
 console.log(saved ? "Found saved progress for these files. Carrying on from there." : `Reading ${basename(signupsFile)} and ${basename(statementFile)}.`);
 if (!provider) console.log("No model key found, so plain rules do the work and more is left for you. See the readme.");
 const report = await runMatch({

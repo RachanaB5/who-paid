@@ -33,10 +33,10 @@ test("saved progress from other files is refused", async () => {
 });
 
 test("a real process killed halfway finishes when started again", async () => {
-  const dir = mkdtempSync(join(tmpdir(), "paidproof-"));
+  const dir = mkdtempSync(join(tmpdir(), "whopaid-"));
   const start = (killAfter) => new Promise((resolve) => {
-    const env = { PATH: process.env.PATH, HOME: process.env.HOME, PAIDPROOF_DIR: dir, PAIDPROOF_SLOW_MS: "60" };
-    const child = spawn(process.execPath, ["paidproof.mjs", "data/practice/signups.csv", "data/practice/statement.csv", join(dir, "report.csv")], { cwd: root, env });
+    const env = { PATH: process.env.PATH, HOME: process.env.HOME, WHOPAID_DIR: dir, WHOPAID_SLOW_MS: "60" };
+    const child = spawn(process.execPath, ["whopaid.mjs", "data/practice/signups.csv", "data/practice/statement.csv", join(dir, "report.csv")], { cwd: root, env });
     let out = ""; child.stdout.on("data", (d) => { out += d; if (killAfter && out.split("Batch ").length > killAfter) child.kill("SIGKILL"); });
     child.on("exit", (code, signal) => resolve({ out, code, signal }));
   });
