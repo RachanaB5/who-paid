@@ -38,6 +38,12 @@ test("an answer that is cut off halfway is asked for again", async () => {
   assert.deepEqual({ ...r.counts }, { ...good.counts }); assert.ok(m.calls() > clean.calls());
 });
 
+test("a dropped connection does not end the run, and a long one says so in the end", async () => {
+  const drop = () => { throw Object.assign(new TypeError("fetch failed"), { cause: Object.assign(new Error("timed out"), { code: "UND_ERR_CONNECT_TIMEOUT" }) }); }, c = clock();
+  const m = model((n) => (n > 3 && n < 7 ? drop() : null), c); assert.equal((await runMatch({ files, provider: m.provider, tell: m.tell })).counts.signups, 123);
+  await assert.rejects(runMatch({ files, provider: model(drop, clock()).provider }), /fetch failed/);
+});
+
 test("with no calls left today, plain rules finish the job and nothing extra is marked as paid", async () => {
   const c = clock(), m = model(() => full("9h12m4s", "Day"), c);
   const r = await runMatch({ files, provider: m.provider, tell: m.tell }), plain = await runMatch({ files, provider: null });
