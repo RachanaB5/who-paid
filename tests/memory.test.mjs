@@ -23,7 +23,7 @@ test("the next fest: known payers are suggested, never settled, and forgotten wh
   const known = await firstFest(), { files, answers } = makeNext(), back = answers.filter((a) => a.kind === "returning"); assert.ok(back.length >= 5);
   const plain = await runMatch({ files, provider: null }), with_ = await runMatch({ files, known, provider: null }), of = (r) => r.signups.filter((s) => back.some((a) => a.row === s.row));
   assert.ok(of(plain).every((s) => s.kind !== "reading")); assert.ok(of(with_).filter((s) => s.kind === "reading").length >= 5); assert.ok(of(with_).every((s) => s.status !== "matched"));
-  const k = score(with_, answers); assert.equal(k.matched.wrong, 0); assert.equal(k.readings.wrong, 0); assert.match(of(with_).find((s) => s.kind === "reading").reason, /You said yes/);
+  const k = score(with_, answers); assert.equal(k.matched.wrong, 0); assert.equal(k.readings.wrong, 0); assert.match(of(with_).find((s) => s.kind === "reading").reason, /at an earlier fest/);
   const none = known.reduce((list, f) => forget(list, f), known); assert.deepEqual(none, []);
   assert.deepEqual(cleanKnown([{ upiId: 4 }, null, "x", { upiId: "a@b", payer: "A", student: "B", extra: 1 }]), [{ upiId: "a@b", payer: "A", student: "B", phone: "", when: 0 }]);
 });

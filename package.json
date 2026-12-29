@@ -11,9 +11,10 @@
     "@fontsource-variable/manrope": "^6.0.0",
     "@future-agi/omega-core": "^1.16.0",
     "@phosphor-icons/core": "^2.1.1",
+    "qrcode-generator": "^2.0.4",
     "vite": "^8.4.6"
   },
-  "description": "Matches college fest sign ups to UPI payments on a bank statement, and shows the proof for every match.",
+  "description": "Matches college fest sign ups to UPI payments on a bank statement, asks the students who are not clear, and shows the proof for every match.",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
@@ -22,6 +23,8 @@
     "fests": "node data/make-fests.mjs",
     "test": "node --test tests/*.test.mjs",
     "attack": "node scripts/attack.mjs",
-    "measure": "node --env-file-if-exists=.env.local scripts/measure.mjs"
+    "measure": "node --env-file-if-exists=.env.local scripts/measure.mjs",
+    "attack:replies": "node scripts/attack-replies.mjs",
+    "round": "node --env-file-if-exists=.env.local scripts/round.mjs"
   }
 }

@@ -1,17 +1,20 @@
 // The web endpoint, over real HTTP on this computer.
-import test from "node:test";
+import test, { after } from "node:test";
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { filesOf } from "./helpers.mjs";
 import { finishedBatches } from "../lib/saved.js";
 
-process.env.PAIDPROOF_SLOW_MS = "300";
-const { respond } = await import("../lib/handler.js");
+process.env.PAIDPROOF_SLOW_MS = "300"; const dir = mkdtempSync(join(tmpdir(), "box-")); process.env.PAIDPROOF_MAIL = join(dir, "mail.json"); after(() => rmSync(dir, { recursive: true }));
+const { respond, respondBox } = await import("../lib/handler.js");
 for (const k of ["GEMINI_API_KEY", "PAIDPROOF_MODEL"]) delete process.env[k];
 async function serve(options, fn) {
-  const server = createServer((req, res) => { const parts = []; req.on("data", (c) => parts.push(c)); req.on("end", () => { let body = null; try { body = JSON.parse(Buffer.concat(parts)); } catch { /* bad on purpose */ } respond(req, res, body, options); }); });
+  const server = createServer((req, res) => { const parts = []; req.on("data", (c) => parts.push(c)); req.on("end", () => { let body = null; try { body = JSON.parse(Buffer.concat(parts)); } catch { /* bad on purpose */ } (req.url === "/api/box" ? respondBox : respond)(req, res, body, options); }); });
   await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
-  const post = async (body, who = "1.1.1.1") => { const r = await fetch(`http://127.0.0.1:${server.address().port}/api/run`, { method: "POST", headers: { "x-forwarded-for": who }, body: typeof body === "string" ? body : JSON.stringify(body) }); const text = await r.text(); return { status: r.status, text, lines: r.headers.get("content-type").includes("ndjson") ? text.trim().split("\n").map((l) => JSON.parse(l)) : null }; };
+  const post = async (body, who = "1.1.1.1", path = "run") => { const r = await fetch(`http://127.0.0.1:${server.address().port}/api/${path}`, { method: "POST", headers: { "x-forwarded-for": who }, body: typeof body === "string" ? body : JSON.stringify(body) }); const text = await r.text(); return { status: r.status, text, lines: r.headers.get("content-type").includes("ndjson") ? text.trim().split("\n").map((l) => JSON.parse(l)) : null }; };
   try { await fn(post); } finally { server.close(); }
 }
 const files = filesOf("unseen");
@@ -45,4 +48,23 @@ test("when the host's time runs out, the page can carry on until it is done", ()
     const now = saved ? finishedBatches(saved.checkpoint).size : 0; assert.ok(now >= finished, "finished work was lost"); finished = now;
   } while (last.type === "more" && rounds < 20);
   assert.equal(last.type, "done"); assert.ok(rounds > 1, "it was cut at least once"); assert.equal(last.decisions.flatMap((d) => d.rows).length, 123);
+}));
+
+test("a whole follow up over the web: write, wait for a yes, send, answer on a private link, look again", () => serve({}, async (post) => {
+  const who = "4.4.4.4", desk = "a-long-random-desk-code-for-the-web", files = filesOf("unseen"), box = (b) => post(b, who, "box").then((r) => ({ status: r.status, ...JSON.parse(r.text) }));
+  const done = (await post({ files }, who)).lines.at(-1), base = { files, columns: done.columns, decisions: done.decisions, log: [], asks: {} };
+  const wrote = (await post({ ...base, action: "write" }, who)).lines, letters = wrote.at(-1); assert.equal(letters.type, "letters"); assert.ok(letters.letters.length >= 12); assert.ok(wrote.some((l) => l.type === "step" && l.kind === "wrote"));
+  assert.deepEqual((await box({ action: "check", desk })).replies, []);
+  const nothing = (await post({ ...base, action: "send", saved: letters.saved, letters: [], desk }, who)).lines.at(-1); assert.match(nothing.error, /at least one/);
+  const link = (await post({ ...base, action: "send", saved: letters.saved, letters: [{ row: letters.letters[0].row, text: "Pay the rest at https://pay.example now" }], desk }, who)).lines.at(-1); assert.match(link.error, /must not hold a link/);
+  const { sent } = (await post({ ...base, action: "send", saved: letters.saved, letters: letters.letters.map(({ row, text }) => ({ row, text })), desk }, who)).lines.at(-1); assert.equal(sent.length, letters.letters.length);
+  const one = sent[0], seen = await box({ action: "look", token: one.token }); assert.equal(seen.text, one.text); assert.equal((await box({ action: "look", token: "nope" })).status, 404);
+  assert.ok((await box({ action: "answer", token: one.token, text: "Not paid yet, I will pay on Friday" })).ok); const { replies } = await box({ action: "check", desk }); assert.equal(replies[0].row, one.row);
+  const heard = (await post({ ...base, action: "hear", asks: { [one.row]: [one] }, log: [{ t: "reply", row: one.row, text: replies[0].text }], rows: [one.row] }, who)).lines.at(-1); assert.equal(heard.type, "found"); assert.equal(heard.decisions[0].kind, "promised");
+  await box({ action: "close", desk }); assert.equal((await box({ action: "look", token: one.token })).status, 404); assert.equal((await box({ action: "check", desk: "x" })).status, 400);
+}));
+test("a made up history cannot break the server", () => serve({}, async (post) => {
+  const done = (await post({ files }, "3.3.3.3")).lines.at(-1), base = { files, columns: done.columns, decisions: done.decisions };
+  for (const log of ["x", [null, 4, { t: "found" }, { t: "found", decisions: [{ rows: "a", lines: [] }, null] }, { rows: [1e9], lines: [2] }, { rows: ["a"], lines: [] }, { t: "reply", row: 1e9, text: "hi" }]]) { const last = (await post({ ...base, action: "hear", log, asks: { a: 4, 5: [null] }, rows: ["z", 7] }, "3.3.3.3")).lines.at(-1); assert.ok(["found", "error"].includes(last.type)); }
+  assert.equal((await post({ files, action: "write" }, "3.3.3.3")).status, 400);
 }));

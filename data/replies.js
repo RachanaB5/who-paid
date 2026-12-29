@@ -29,7 +29,7 @@ const SAY = {
 const DAYS = ["Friday", "Saturday", "Monday"];
 
 export function makeReplies(name, seed, asked) {
-  const [sheet, options] = FESTS[name], { fest, answers } = makeFest(name, seed);
+  const { fest, answers } = name === "next" ? makeNext() : makeFest(name, seed), [sheet, options] = FESTS[name] ?? FESTS.practice;
   const d = dice((seed ?? options.seed) + 7777), first = !seed && options.style === "first", pool = SAY[first ? "first" : "second"];
   const pick = (kind, x) => d.pick(seed && d.next() < .5 ? SAY.first[kind](x) : pool[kind](x));
   const byRef = new Map(fest.payments.map((p) => [p.ref, p])), end = Math.max(...fest.payments.map((p) => p.time.getTime()));
@@ -71,5 +71,5 @@ export function makeNext() {
     next.signups.push({ ...s, time, reference: d.pick(["", "paid", "done"]), note: "", truth: { kind: "returning", outcome: "paid", refs: [ref] } });
   }
   next.signups.sort((a, b) => a.time - b.time); next.payments.sort((a, b) => a.time - b.time);
-  return { files: sheetOne(next), answers: next.signups.map((s, i) => ({ row: i + 2, name: s.name, due: s.pass.fee, ...s.truth })) };
+  return { fest: next, files: sheetOne(next), answers: next.signups.map((s, i) => ({ row: i + 2, name: s.name, due: s.pass.fee, ...s.truth })) };
 }
