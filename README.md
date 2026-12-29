@@ -112,9 +112,11 @@ The sample fests come from [`data/fests.js`](data/fests.js). Every student, phon
 | Large, 505 sign ups | Reference only | 374 | 0 | 0 | 0 | 131 |
 | | A good script | 442 | 6 | 0 | 0 | 57 |
 | | Who Paid, no AI key | 423 | 0 | 11 | 2 | 69 |
+| | **Who Paid** | **424** | **0** | **41** | **0** | **40** |
 | Unseen, 79 sign ups | Reference only | 41 | 0 | 0 | 0 | 38 |
 | | A good script | 60 | 4 | 0 | 0 | 15 |
 | | Who Paid, no AI key | 58 | 0 | 2 | 2 | 17 |
+| | **Who Paid** | **62** | **0** | **8** | **0** | **9** |
 
 "Settled right" counts students matched to the right payment and students correctly marked as not paid.
 
@@ -122,15 +124,18 @@ The sample fests come from [`data/fests.js`](data/fests.js). Every student, phon
 
 | Fest | After | Settled right | Settled wrong | Suggested right | Suggested wrong | Left for a person |
 |---|---|---|---|---|---|---|
-| Large | The first pass | 423 | 0 | 11 | 2 | 69 |
-| | 67 answers | 429 | 0 | 31 | 1 | 43 |
-| | A newer statement | 440 | 0 | 32 | 1 | 32 |
-| Unseen | The first pass | 58 | 0 | 2 | 2 | 17 |
-| | 16 answers | 61 | 0 | 8 | 0 | 10 |
+| Large | The first pass | 424 | 0 | 41 | 0 | 40 |
+| | 35 answers | 426 | 0 | 54 | 0 | 23 |
+| | A newer statement | 436 | 0 | 55 | 0 | 14 |
+| Unseen | The first pass | 62 | 0 | 9 | 0 | 8 |
+| | 8 answers | 62 | 0 | 10 | 0 | 6 |
+| | A newer statement | 65 | 0 | 10 | 0 | 4 |
 | Next fest, 46 sign ups | Without memory | 37 | 0 | 0 | 0 | 1 |
-| | With 6 remembered payers | 37 | 0 | 5 | 0 | 1 |
+| | With 7 remembered payers | 37 | 0 | 6 | 0 | 1 |
 
-All of these are without an AI key, so they show what the plain rules do alone.
+Measured on 29 December 2026 with `gemini-3.5-flash-lite` on a free key, one run of each. A model does not answer the same way twice, so expect the last three columns to move by a few. Without a key, the same commands show what the plain rules do alone.
+
+These runs found real faults, each fixed with a test that fails on the old code or proves the new behaviour: a busy minute, an overloaded model, an answer cut off halfway and a dropped connection each used to end the run, and Stop did not reach the agent. See [`lib/patience.js`](lib/patience.js).
 
 ## Privacy
 
