@@ -1,0 +1,10 @@
+node_modules
+dist
+.env*
+!.env.example
+.paidproof
+*-report.csv
+film
+.vercel
+.DS_Store
+.cache
