@@ -1,17 +1,6 @@
 [
  {
   "row": 2,
-  "name": "Anjali Shetty",
-  "due": 499,
-  "kind": "reused",
-  "outcome": "paid",
-  "refs": [
-   "635033081537"
-  ],
-  "personOk": true
- },
- {
-  "row": 3,
   "name": "Ishaan Shetty",
   "due": 299,
   "kind": "clean",
@@ -21,7 +10,7 @@
   ]
  },
  {
-  "row": 4,
+  "row": 3,
   "name": "Sahana Thomas",
   "due": 299,
   "kind": "clean",
@@ -31,7 +20,7 @@
   ]
  },
  {
-  "row": 5,
+  "row": 4,
   "name": "Divya Shetty",
   "due": 749,
   "kind": "clean",
@@ -41,16 +30,7 @@
   ]
  },
  {
-  "row": 6,
-  "name": "Keerthana Rao",
-  "due": 499,
-  "kind": "reused",
-  "outcome": "unpaid",
-  "refs": [],
-  "personOk": true
- },
- {
-  "row": 7,
+  "row": 5,
   "name": "Tanvi Roy",
   "due": 749,
   "kind": "clean",
@@ -60,15 +40,18 @@
   ]
  },
  {
-  "row": 8,
-  "name": "Ishaan Bhat",
+  "row": 6,
+  "name": "Shreya Verma",
   "due": 499,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
+  "kind": "reused",
+  "outcome": "paid",
+  "refs": [
+   "635922981090"
+  ],
+  "personOk": true
  },
  {
-  "row": 9,
+  "row": 7,
   "name": "Dhruv Kamath",
   "due": 299,
   "kind": "clean",
@@ -78,37 +61,17 @@
   ]
  },
  {
-  "row": 10,
-  "name": "Charan Hegde",
-  "due": 299,
-  "kind": "parent",
+  "row": 8,
+  "name": "Zoya Khan",
+  "due": 499,
+  "kind": "script",
   "outcome": "paid",
   "refs": [
-   "634001663869"
+   "635100284617"
   ]
  },
  {
-  "row": 11,
-  "name": "Nandini Varma",
-  "due": 299,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635131244847"
-  ]
- },
- {
-  "row": 12,
-  "name": "Nandini Trivedi",
-  "due": 299,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635131244847"
-  ]
- },
- {
-  "row": 13,
+  "row": 9,
   "name": "Sahana Verma",
   "due": 499,
   "kind": "clean",
@@ -118,17 +81,7 @@
   ]
  },
  {
-  "row": 14,
-  "name": "Tanvi Yadav",
-  "due": 499,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "634440688611"
-  ]
- },
- {
-  "row": 15,
+  "row": 10,
   "name": "Arjun Roy",
   "due": 299,
   "kind": "clean",
@@ -138,7 +91,7 @@
   ]
  },
  {
-  "row": 16,
+  "row": 11,
   "name": "Harsh Iyer",
   "due": 499,
   "kind": "clean",
@@ -148,35 +101,7 @@
   ]
  },
  {
-  "row": 17,
-  "name": "Vaishnavi Shetty",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634410497901"
-  ]
- },
- {
-  "row": 18,
-  "name": "Deepika Chandra",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636277745274"
-  ]
- },
- {
-  "row": 19,
-  "name": "Janhvi Naidu",
-  "due": 499,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 20,
+  "row": 12,
   "name": "Aisha Gowda",
   "due": 299,
   "kind": "clean",
@@ -186,7 +111,16 @@
   ]
  },
  {
-  "row": 21,
+  "row": 13,
+  "name": "Gauri Kulkarni",
+  "due": 499,
+  "kind": "reused",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 14,
   "name": "Aryan Patel",
   "due": 499,
   "kind": "clean",
@@ -196,7 +130,7 @@
   ]
  },
  {
-  "row": 22,
+  "row": 15,
   "name": "Lakshya Das",
   "due": 299,
   "kind": "clean",
@@ -206,27 +140,7 @@
   ]
  },
  {
-  "row": 23,
-  "name": "Arjun Sharma",
-  "due": 749,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "635512953150"
-  ]
- },
- {
-  "row": 24,
-  "name": "Reema Joshi",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635967176006"
-  ]
- },
- {
-  "row": 25,
+  "row": 16,
   "name": "Gauri Kamath",
   "due": 749,
   "kind": "clean",
@@ -236,7 +150,7 @@
   ]
  },
  {
-  "row": 26,
+  "row": 17,
   "name": "Jahnavi Patil",
   "due": 749,
   "kind": "clean",
@@ -246,7 +160,7 @@
   ]
  },
  {
-  "row": 27,
+  "row": 18,
   "name": "Tanvi Patel",
   "due": 499,
   "kind": "clean",
@@ -256,7 +170,7 @@
   ]
  },
  {
-  "row": 28,
+  "row": 19,
   "name": "Divya Pai",
   "due": 499,
   "kind": "clean",
@@ -266,7 +180,7 @@
   ]
  },
  {
-  "row": 29,
+  "row": 20,
   "name": "Kiran Trivedi",
   "due": 299,
   "kind": "clean",
@@ -276,7 +190,7 @@
   ]
  },
  {
-  "row": 30,
+  "row": 21,
   "name": "Kiran Saxena",
   "due": 499,
   "kind": "clean",
@@ -286,48 +200,37 @@
   ]
  },
  {
-  "row": 31,
-  "name": "Prerna Thomas",
-  "due": 749,
-  "kind": "reused",
-  "outcome": "paid",
+  "row": 22,
+  "name": "Divya Iyer",
+  "due": 299,
+  "kind": "short",
+  "outcome": "short",
   "refs": [
    "635580953508"
-  ],
-  "personOk": true
- },
- {
-  "row": 32,
-  "name": "Varun Sharma",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635176173620"
   ]
  },
  {
-  "row": 33,
+  "row": 23,
+  "name": "Nisha Saxena",
+  "due": 299,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "634939513207"
+  ]
+ },
+ {
+  "row": 24,
   "name": "Harsh Kumar",
   "due": 299,
-  "kind": "typo",
+  "kind": "parent",
   "outcome": "paid",
   "refs": [
    "635734587427"
   ]
  },
  {
-  "row": 34,
-  "name": "Krithika Chandra",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634040937888"
-  ]
- },
- {
-  "row": 35,
+  "row": 25,
   "name": "Deepika Joshi",
   "due": 299,
   "kind": "clean",
@@ -337,7 +240,7 @@
   ]
  },
  {
-  "row": 36,
+  "row": 26,
   "name": "Siddharth Varma",
   "due": 299,
   "kind": "clean",
@@ -347,26 +250,17 @@
   ]
  },
  {
-  "row": 37,
-  "name": "Nikhil Chandra",
-  "due": 299,
-  "kind": "parent",
+  "row": 27,
+  "name": "Keerthana Gowda",
+  "due": 499,
+  "kind": "typo",
   "outcome": "paid",
   "refs": [
-   "635101880278"
+   "636417575539"
   ]
  },
  {
-  "row": 38,
-  "name": "Divya Iyer",
-  "due": 749,
-  "kind": "reused",
-  "outcome": "unpaid",
-  "refs": [],
-  "personOk": true
- },
- {
-  "row": 39,
+  "row": 28,
   "name": "Raghav Joshi",
   "due": 749,
   "kind": "clean",
@@ -376,17 +270,7 @@
   ]
  },
  {
-  "row": 40,
-  "name": "Reema Saxena",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635780906658"
-  ]
- },
- {
-  "row": 41,
+  "row": 29,
   "name": "Farhan Mishra",
   "due": 749,
   "kind": "clean",
@@ -396,27 +280,7 @@
   ]
  },
  {
-  "row": 42,
-  "name": "Manasa Reddy",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635780906658"
-  ]
- },
- {
-  "row": 43,
-  "name": "Aisha Sen",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636007503313"
-  ]
- },
- {
-  "row": 44,
+  "row": 30,
   "name": "Divya Hegde",
   "due": 299,
   "kind": "clean",
@@ -426,17 +290,7 @@
   ]
  },
  {
-  "row": 45,
-  "name": "Nisha Kumar",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635780906658"
-  ]
- },
- {
-  "row": 46,
+  "row": 31,
   "name": "Sanjana Reddy",
   "due": 749,
   "kind": "clean",
@@ -446,7 +300,7 @@
   ]
  },
  {
-  "row": 47,
+  "row": 32,
   "name": "Madhav Roy",
   "due": 299,
   "kind": "clean",
@@ -456,7 +310,7 @@
   ]
  },
  {
-  "row": 48,
+  "row": 33,
   "name": "Nisha Roy",
   "due": 499,
   "kind": "clean",
@@ -466,17 +320,7 @@
   ]
  },
  {
-  "row": 49,
-  "name": "Naveen Yadav",
-  "due": 499,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "634171385488"
-  ]
- },
- {
-  "row": 50,
+  "row": 34,
   "name": "Divya Nair",
   "due": 749,
   "kind": "clean",
@@ -486,7 +330,7 @@
   ]
  },
  {
-  "row": 51,
+  "row": 35,
   "name": "Kiran Kapoor",
   "due": 499,
   "kind": "clean",
@@ -496,7 +340,30 @@
   ]
  },
  {
-  "row": 52,
+  "row": 36,
+  "name": "Rohan Hegde",
+  "due": 499,
+  "kind": "reused",
+  "outcome": "paid",
+  "refs": [
+   "636925085496"
+  ],
+  "personOk": true
+ },
+ {
+  "row": 37,
+  "name": "Shreya Jain",
+  "due": 499,
+  "kind": "twice",
+  "outcome": "paid",
+  "refs": [
+   "636974324051",
+   "636986304295"
+  ],
+  "anyOne": true
+ },
+ {
+  "row": 38,
   "name": "Vikram Sharma",
   "due": 499,
   "kind": "clean",
@@ -506,17 +373,7 @@
   ]
  },
  {
-  "row": 53,
-  "name": "Rohan Menon",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636690239558"
-  ]
- },
- {
-  "row": 54,
+  "row": 39,
   "name": "Lavanya Ghosh",
   "due": 749,
   "kind": "clean",
@@ -526,7 +383,7 @@
   ]
  },
  {
-  "row": 55,
+  "row": 40,
   "name": "Reema Mehta",
   "due": 499,
   "kind": "clean",
@@ -536,7 +393,7 @@
   ]
  },
  {
-  "row": 56,
+  "row": 41,
   "name": "Divya Sen",
   "due": 749,
   "kind": "clean",
@@ -546,15 +403,7 @@
   ]
  },
  {
-  "row": 57,
-  "name": "Nikhil Nair",
-  "due": 749,
-  "kind": "trick",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 58,
+  "row": 42,
   "name": "Harini Kapoor",
   "due": 749,
   "kind": "clean",
@@ -564,7 +413,7 @@
   ]
  },
  {
-  "row": 59,
+  "row": 43,
   "name": "Aisha Das",
   "due": 499,
   "kind": "clean",
@@ -574,7 +423,7 @@
   ]
  },
  {
-  "row": 60,
+  "row": 44,
   "name": "Meera Bhat",
   "due": 499,
   "kind": "clean",
@@ -584,7 +433,7 @@
   ]
  },
  {
-  "row": 61,
+  "row": 45,
   "name": "Akash Dutta",
   "due": 499,
   "kind": "clean",
@@ -594,17 +443,7 @@
   ]
  },
  {
-  "row": 62,
-  "name": "Bhavana Hegde",
-  "due": 299,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "634129698605"
-  ]
- },
- {
-  "row": 63,
+  "row": 46,
   "name": "Gautam Bose",
   "due": 299,
   "kind": "clean",
@@ -614,7 +453,7 @@
   ]
  },
  {
-  "row": 64,
+  "row": 47,
   "name": "Aditi Singh",
   "due": 299,
   "kind": "clean",
@@ -624,7 +463,7 @@
   ]
  },
  {
-  "row": 65,
+  "row": 48,
   "name": "Naveen Menon",
   "due": 499,
   "kind": "clean",
@@ -634,7 +473,16 @@
   ]
  },
  {
-  "row": 66,
+  "row": 49,
+  "name": "Manasa Gowda",
+  "due": 499,
+  "kind": "reused",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 50,
   "name": "Rohan Naidu",
   "due": 749,
   "kind": "clean",
@@ -644,7 +492,7 @@
   ]
  },
  {
-  "row": 67,
+  "row": 51,
   "name": "Aryan Iyer",
   "due": 299,
   "kind": "clean",
@@ -654,17 +502,7 @@
   ]
  },
  {
-  "row": 68,
-  "name": "Prerna Yadav",
-  "due": 299,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "636569489631"
-  ]
- },
- {
-  "row": 69,
+  "row": 52,
   "name": "Harsh Verma",
   "due": 749,
   "kind": "clean",
@@ -674,17 +512,36 @@
   ]
  },
  {
-  "row": 70,
-  "name": "Anjali Naidu",
+  "row": 53,
+  "name": "Sameer Dutta",
   "due": 299,
-  "kind": "parent",
+  "kind": "script",
   "outcome": "paid",
   "refs": [
-   "635346801934"
+   "634088090806"
   ]
  },
  {
-  "row": 71,
+  "row": 54,
+  "name": "Dhruv Kulkarni",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635190257107"
+  ]
+ },
+ {
+  "row": 55,
+  "name": "Anjali Naidu",
+  "due": 299,
+  "kind": "later",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 56,
   "name": "Lavanya Nair",
   "due": 749,
   "kind": "clean",
@@ -694,27 +551,47 @@
   ]
  },
  {
-  "row": 72,
-  "name": "Karan Singh",
-  "due": 299,
-  "kind": "clean",
+  "row": 57,
+  "name": "Srinidhi Thomas",
+  "due": 499,
+  "kind": "group",
   "outcome": "paid",
   "refs": [
-   "634463135694"
+   "635190257107"
   ]
  },
  {
-  "row": 73,
-  "name": "Rohan Bhat",
+  "row": 58,
+  "name": "Ishaan Pillai",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635190257107"
+  ]
+ },
+ {
+  "row": 59,
+  "name": "Krithika Joshi",
   "due": 299,
   "kind": "parent",
   "outcome": "paid",
   "refs": [
-   "635106729679"
+   "635101631489"
   ]
  },
  {
-  "row": 74,
+  "row": 60,
+  "name": "Ishita Agarwal",
+  "due": 749,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "636153842398"
+  ]
+ },
+ {
+  "row": 61,
   "name": "Deepika Naidu",
   "due": 299,
   "kind": "clean",
@@ -724,7 +601,7 @@
   ]
  },
  {
-  "row": 75,
+  "row": 62,
   "name": "Dhruv Joshi",
   "due": 749,
   "kind": "clean",
@@ -734,7 +611,7 @@
   ]
  },
  {
-  "row": 76,
+  "row": 63,
   "name": "Farhan Khan",
   "due": 299,
   "kind": "clean",
@@ -744,7 +621,37 @@
   ]
  },
  {
-  "row": 77,
+  "row": 64,
+  "name": "Tanvi Hegde",
+  "due": 749,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "636153842398"
+  ]
+ },
+ {
+  "row": 65,
+  "name": "Siddharth Kamath",
+  "due": 749,
+  "kind": "clean",
+  "outcome": "paid",
+  "refs": [
+   "634993561247"
+  ]
+ },
+ {
+  "row": 66,
+  "name": "Dhruv Thomas",
+  "due": 749,
+  "kind": "nick",
+  "outcome": "paid",
+  "refs": [
+   "634055620014"
+  ]
+ },
+ {
+  "row": 67,
   "name": "Vikram Naidu",
   "due": 499,
   "kind": "clean",
@@ -754,7 +661,17 @@
   ]
  },
  {
-  "row": 78,
+  "row": 68,
+  "name": "Prerna Ghosh",
+  "due": 749,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "636617362053"
+  ]
+ },
+ {
+  "row": 69,
   "name": "Sahana Bose",
   "due": 299,
   "kind": "clean",
@@ -764,7 +681,7 @@
   ]
  },
  {
-  "row": 79,
+  "row": 70,
   "name": "Ritika Kulkarni",
   "due": 499,
   "kind": "clean",
@@ -774,17 +691,7 @@
   ]
  },
  {
-  "row": 80,
-  "name": "Nikhil Kumar",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634771774092"
-  ]
- },
- {
-  "row": 81,
+  "row": 71,
   "name": "Ishaan Sharma",
   "due": 499,
   "kind": "clean",
@@ -794,7 +701,7 @@
   ]
  },
  {
-  "row": 82,
+  "row": 72,
   "name": "Reema Thomas",
   "due": 299,
   "kind": "clean",
@@ -804,29 +711,7 @@
   ]
  },
  {
-  "row": 83,
-  "name": "Deepika Krishnan",
-  "due": 749,
-  "kind": "twins",
-  "outcome": "paid",
-  "refs": [
-   "634137018769"
-  ],
-  "mustAsk": true
- },
- {
-  "row": 84,
-  "name": "Deepika Kaushik",
-  "due": 749,
-  "kind": "twins",
-  "outcome": "paid",
-  "refs": [
-   "634025139260"
-  ],
-  "mustAsk": true
- },
- {
-  "row": 85,
+  "row": 73,
   "name": "Vikram Sen",
   "due": 299,
   "kind": "clean",
@@ -836,17 +721,46 @@
   ]
  },
  {
-  "row": 86,
-  "name": "Meera Reddy",
-  "due": 749,
-  "kind": "noref",
+  "row": 74,
+  "name": "Ishita Varma",
+  "due": 299,
+  "kind": "group",
   "outcome": "paid",
   "refs": [
-   "636605842913"
+   "635805176067"
   ]
  },
  {
-  "row": 87,
+  "row": 75,
+  "name": "Tanvi Das",
+  "due": 299,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635805176067"
+  ]
+ },
+ {
+  "row": 76,
+  "name": "Megha Joshi",
+  "due": 299,
+  "kind": "cash",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 77,
+  "name": "Rachit Roy",
+  "due": 299,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "635005375745"
+  ]
+ },
+ {
+  "row": 78,
   "name": "Tejas Menon",
   "due": 499,
   "kind": "clean",
@@ -856,7 +770,7 @@
   ]
  },
  {
-  "row": 88,
+  "row": 79,
   "name": "Tejas Mehta",
   "due": 299,
   "kind": "clean",
@@ -866,7 +780,7 @@
   ]
  },
  {
-  "row": 89,
+  "row": 80,
   "name": "Bhavana Prasad",
   "due": 299,
   "kind": "clean",
@@ -876,7 +790,7 @@
   ]
  },
  {
-  "row": 90,
+  "row": 81,
   "name": "Megha Bhat",
   "due": 749,
   "kind": "clean",
@@ -886,7 +800,7 @@
   ]
  },
  {
-  "row": 91,
+  "row": 82,
   "name": "Siddharth Singh",
   "due": 749,
   "kind": "clean",
@@ -896,19 +810,17 @@
   ]
  },
  {
-  "row": 92,
-  "name": "Esha Shah",
+  "row": 83,
+  "name": "Naveen Hegde",
   "due": 499,
-  "kind": "twice",
-  "outcome": "paid",
+  "kind": "short",
+  "outcome": "short",
   "refs": [
-   "636584135962",
-   "635652635551"
-  ],
-  "anyOne": true
+   "634975738446"
+  ]
  },
  {
-  "row": 93,
+  "row": 84,
   "name": "Kavya Khan",
   "due": 299,
   "kind": "clean",
@@ -918,7 +830,7 @@
   ]
  },
  {
-  "row": 94,
+  "row": 85,
   "name": "Rachit Sen",
   "due": 499,
   "kind": "clean",
@@ -928,17 +840,27 @@
   ]
  },
  {
-  "row": 95,
-  "name": "Sneha Kulkarni",
-  "due": 499,
+  "row": 86,
+  "name": "Raghav Singh",
+  "due": 749,
   "kind": "typo",
   "outcome": "paid",
   "refs": [
-   "634163826305"
+   "635361876282"
   ]
  },
  {
-  "row": 96,
+  "row": 87,
+  "name": "Ishaan Chandra",
+  "due": 499,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "635607076144"
+  ]
+ },
+ {
+  "row": 88,
   "name": "Raghav Prasad",
   "due": 299,
   "kind": "clean",
@@ -948,7 +870,7 @@
   ]
  },
  {
-  "row": 97,
+  "row": 89,
   "name": "Aarav Yadav",
   "due": 299,
   "kind": "clean",
@@ -958,27 +880,17 @@
   ]
  },
  {
-  "row": 98,
-  "name": "Pranav Gowda",
-  "due": 749,
-  "kind": "noref",
+  "row": 90,
+  "name": "Kavya Mishra",
+  "due": 299,
+  "kind": "typo",
   "outcome": "paid",
   "refs": [
-   "636459640184"
+   "636692138394"
   ]
  },
  {
-  "row": 99,
-  "name": "Aditi Hegde",
-  "due": 499,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "635009276300"
-  ]
- },
- {
-  "row": 100,
+  "row": 91,
   "name": "Megha Kamath",
   "due": 499,
   "kind": "clean",
@@ -988,17 +900,7 @@
   ]
  },
  {
-  "row": 101,
-  "name": "Vidya Sharma",
-  "due": 749,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "636594155712"
-  ]
- },
- {
-  "row": 102,
+  "row": 92,
   "name": "Harini Sharma",
   "due": 749,
   "kind": "clean",
@@ -1008,25 +910,7 @@
   ]
  },
  {
-  "row": 103,
-  "name": "Megha Kumar",
-  "due": 749,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "636067140466"
-  ]
- },
- {
-  "row": 104,
-  "name": "Rahul Kapoor",
-  "due": 299,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 105,
+  "row": 93,
   "name": "Bhavana Menon",
   "due": 499,
   "kind": "clean",
@@ -1036,7 +920,7 @@
   ]
  },
  {
-  "row": 106,
+  "row": 94,
   "name": "Meera Chandra",
   "due": 299,
   "kind": "clean",
@@ -1046,7 +930,7 @@
   ]
  },
  {
-  "row": 107,
+  "row": 95,
   "name": "Srinidhi Kapoor",
   "due": 299,
   "kind": "clean",
@@ -1056,7 +940,7 @@
   ]
  },
  {
-  "row": 108,
+  "row": 96,
   "name": "Yash Pai",
   "due": 499,
   "kind": "clean",
@@ -1066,7 +950,7 @@
   ]
  },
  {
-  "row": 109,
+  "row": 97,
   "name": "Aisha Verma",
   "due": 299,
   "kind": "clean",
@@ -1076,7 +960,7 @@
   ]
  },
  {
-  "row": 110,
+  "row": 98,
   "name": "Naveen Naidu",
   "due": 749,
   "kind": "clean",
@@ -1086,7 +970,7 @@
   ]
  },
  {
-  "row": 111,
+  "row": 99,
   "name": "Ishaan Naidu",
   "due": 299,
   "kind": "clean",
@@ -1096,7 +980,7 @@
   ]
  },
  {
-  "row": 112,
+  "row": 100,
   "name": "Yash Sen",
   "due": 299,
   "kind": "clean",
@@ -1106,7 +990,7 @@
   ]
  },
  {
-  "row": 113,
+  "row": 101,
   "name": "Naveen Nair",
   "due": 749,
   "kind": "clean",
@@ -1116,7 +1000,17 @@
   ]
  },
  {
-  "row": 114,
+  "row": 102,
+  "name": "Vikram Trivedi",
+  "due": 749,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "635593637841"
+  ]
+ },
+ {
+  "row": 103,
   "name": "Kiran Kamath",
   "due": 299,
   "kind": "clean",
@@ -1126,7 +1020,7 @@
   ]
  },
  {
-  "row": 115,
+  "row": 104,
   "name": "Mohit Ghosh",
   "due": 499,
   "kind": "clean",
@@ -1136,17 +1030,7 @@
   ]
  },
  {
-  "row": 116,
-  "name": "Ishita Sharma",
-  "due": 749,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "636791344115"
-  ]
- },
- {
-  "row": 117,
+  "row": 105,
   "name": "Rahul Agarwal",
   "due": 499,
   "kind": "clean",
@@ -1156,7 +1040,7 @@
   ]
  },
  {
-  "row": 118,
+  "row": 106,
   "name": "Prerna Reddy",
   "due": 749,
   "kind": "clean",
@@ -1166,7 +1050,17 @@
   ]
  },
  {
-  "row": 119,
+  "row": 107,
+  "name": "Prerna Kulkarni",
+  "due": 299,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "636827142720"
+  ]
+ },
+ {
+  "row": 108,
   "name": "Nandini Roy",
   "due": 299,
   "kind": "clean",
@@ -1176,7 +1070,7 @@
   ]
  },
  {
-  "row": 120,
+  "row": 109,
   "name": "Vikram Reddy",
   "due": 749,
   "kind": "clean",
@@ -1186,7 +1080,33 @@
   ]
  },
  {
-  "row": 121,
+  "row": 110,
+  "name": "Janhvi Yadav",
+  "due": 499,
+  "kind": "script",
+  "outcome": "paid",
+  "refs": [
+   "634756159057"
+  ]
+ },
+ {
+  "row": 111,
+  "name": "Pranav Rao",
+  "due": 749,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 112,
+  "name": "Siddharth Agarwal",
+  "due": 299,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 113,
   "name": "Pooja Das",
   "due": 299,
   "kind": "clean",
@@ -1196,17 +1116,7 @@
   ]
  },
  {
-  "row": 122,
-  "name": "Nandini Saxena",
-  "due": 499,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "634901144747"
-  ]
- },
- {
-  "row": 123,
+  "row": 114,
   "name": "Rohan Sharma",
   "due": 499,
   "kind": "clean",
@@ -1216,7 +1126,7 @@
   ]
  },
  {
-  "row": 124,
+  "row": 115,
   "name": "Uma Shetty",
   "due": 749,
   "kind": "clean",
@@ -1226,17 +1136,7 @@
   ]
  },
  {
-  "row": 125,
-  "name": "Yamini Desai",
-  "due": 499,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "634325333439"
-  ]
- },
- {
-  "row": 126,
+  "row": 116,
   "name": "Anjali Menon",
   "due": 499,
   "kind": "clean",
@@ -1246,7 +1146,7 @@
   ]
  },
  {
-  "row": 127,
+  "row": 117,
   "name": "Keerthana Shetty",
   "due": 299,
   "kind": "clean",
@@ -1256,7 +1156,7 @@
   ]
  },
  {
-  "row": 128,
+  "row": 118,
   "name": "Nisha Rao",
   "due": 749,
   "kind": "clean",
@@ -1266,7 +1166,7 @@
   ]
  },
  {
-  "row": 129,
+  "row": 119,
   "name": "Charan Saxena",
   "due": 749,
   "kind": "clean",
@@ -1276,7 +1176,7 @@
   ]
  },
  {
-  "row": 130,
+  "row": 120,
   "name": "Zoya Prasad",
   "due": 499,
   "kind": "clean",
@@ -1286,7 +1186,7 @@
   ]
  },
  {
-  "row": 131,
+  "row": 121,
   "name": "Aarav Pillai",
   "due": 749,
   "kind": "clean",
@@ -1296,7 +1196,7 @@
   ]
  },
  {
-  "row": 132,
+  "row": 122,
   "name": "Jahnavi Chandra",
   "due": 749,
   "kind": "clean",
@@ -1306,7 +1206,7 @@
   ]
  },
  {
-  "row": 133,
+  "row": 123,
   "name": "Vidya Desai",
   "due": 749,
   "kind": "clean",
@@ -1316,7 +1216,7 @@
   ]
  },
  {
-  "row": 134,
+  "row": 124,
   "name": "Tanvi Shah",
   "due": 299,
   "kind": "clean",
@@ -1326,7 +1226,7 @@
   ]
  },
  {
-  "row": 135,
+  "row": 125,
   "name": "Gautam Das",
   "due": 499,
   "kind": "clean",
@@ -1336,7 +1236,7 @@
   ]
  },
  {
-  "row": 136,
+  "row": 126,
   "name": "Srinidhi Gowda",
   "due": 299,
   "kind": "clean",
@@ -1346,7 +1246,7 @@
   ]
  },
  {
-  "row": 137,
+  "row": 127,
   "name": "Siddharth Bhat",
   "due": 499,
   "kind": "clean",
@@ -1356,17 +1256,7 @@
   ]
  },
  {
-  "row": 138,
-  "name": "Nisha Patel",
-  "due": 749,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "636850449469"
-  ]
- },
- {
-  "row": 139,
+  "row": 128,
   "name": "Akash Nair",
   "due": 749,
   "kind": "clean",
@@ -1376,7 +1266,7 @@
   ]
  },
  {
-  "row": 140,
+  "row": 129,
   "name": "Karan Prasad",
   "due": 749,
   "kind": "clean",
@@ -1386,17 +1276,7 @@
   ]
  },
  {
-  "row": 141,
-  "name": "Tejas Ghosh",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636784423247"
-  ]
- },
- {
-  "row": 142,
+  "row": 130,
   "name": "Vikram Iyer",
   "due": 749,
   "kind": "clean",
@@ -1406,7 +1286,7 @@
   ]
  },
  {
-  "row": 143,
+  "row": 131,
   "name": "Lavanya Shetty",
   "due": 749,
   "kind": "clean",
@@ -1416,17 +1296,7 @@
   ]
  },
  {
-  "row": 144,
-  "name": "Anjali Jain",
-  "due": 499,
-  "kind": "short",
-  "outcome": "short",
-  "refs": [
-   "636653995573"
-  ]
- },
- {
-  "row": 145,
+  "row": 132,
   "name": "Ishita Iyer",
   "due": 299,
   "kind": "clean",
@@ -1436,7 +1306,7 @@
   ]
  },
  {
-  "row": 146,
+  "row": 133,
   "name": "Sneha Sen",
   "due": 499,
   "kind": "clean",
@@ -1446,17 +1316,7 @@
   ]
  },
  {
-  "row": 147,
-  "name": "Dhruv Shah",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636726696988"
-  ]
- },
- {
-  "row": 148,
+  "row": 134,
   "name": "Gautam Ghosh",
   "due": 499,
   "kind": "clean",
@@ -1466,7 +1326,7 @@
   ]
  },
  {
-  "row": 149,
+  "row": 135,
   "name": "Nandini Chandra",
   "due": 299,
   "kind": "clean",
@@ -1476,7 +1336,7 @@
   ]
  },
  {
-  "row": 150,
+  "row": 136,
   "name": "Meera Patel",
   "due": 749,
   "kind": "clean",
@@ -1486,7 +1346,29 @@
   ]
  },
  {
-  "row": 151,
+  "row": 137,
+  "name": "Jahnavi Krishnan",
+  "due": 499,
+  "kind": "twins",
+  "outcome": "paid",
+  "refs": [
+   "636222436634"
+  ],
+  "mustAsk": true
+ },
+ {
+  "row": 138,
+  "name": "Jahnavi Kaushik",
+  "due": 499,
+  "kind": "twins",
+  "outcome": "paid",
+  "refs": [
+   "634493870788"
+  ],
+  "mustAsk": true
+ },
+ {
+  "row": 139,
   "name": "Farhan Bhat",
   "due": 749,
   "kind": "clean",
@@ -1496,7 +1378,7 @@
   ]
  },
  {
-  "row": 152,
+  "row": 140,
   "name": "Tanvi Rao",
   "due": 499,
   "kind": "clean",
@@ -1506,7 +1388,7 @@
   ]
  },
  {
-  "row": 153,
+  "row": 141,
   "name": "Ishaan Varma",
   "due": 749,
   "kind": "clean",
@@ -1516,7 +1398,7 @@
   ]
  },
  {
-  "row": 154,
+  "row": 142,
   "name": "Jahnavi Kumar",
   "due": 299,
   "kind": "clean",
@@ -1526,7 +1408,7 @@
   ]
  },
  {
-  "row": 155,
+  "row": 143,
   "name": "Gauri Menon",
   "due": 749,
   "kind": "clean",
@@ -1536,17 +1418,7 @@
   ]
  },
  {
-  "row": 156,
-  "name": "Nisha Pillai",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635402215723"
-  ]
- },
- {
-  "row": 157,
+  "row": 144,
   "name": "Deepika Trivedi",
   "due": 749,
   "kind": "clean",
@@ -1556,57 +1428,7 @@
   ]
  },
  {
-  "row": 158,
-  "name": "Naveen Reddy",
-  "due": 299,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "634084322173"
-  ]
- },
- {
-  "row": 159,
-  "name": "Madhav Thomas",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636762822695"
-  ]
- },
- {
-  "row": 160,
-  "name": "Harsh Kamath",
-  "due": 299,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "634084322173"
-  ]
- },
- {
-  "row": 161,
-  "name": "Siddharth Gowda",
-  "due": 299,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "634084322173"
-  ]
- },
- {
-  "row": 162,
-  "name": "Pranav Dutta",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634560225360"
-  ]
- },
- {
-  "row": 163,
+  "row": 145,
   "name": "Vaishnavi Varma",
   "due": 299,
   "kind": "clean",
@@ -1616,7 +1438,7 @@
   ]
  },
  {
-  "row": 164,
+  "row": 146,
   "name": "Pooja Prasad",
   "due": 499,
   "kind": "clean",
@@ -1626,7 +1448,7 @@
   ]
  },
  {
-  "row": 165,
+  "row": 147,
   "name": "Sahana Mehta",
   "due": 749,
   "kind": "clean",
@@ -1636,25 +1458,27 @@
   ]
  },
  {
-  "row": 166,
-  "name": "Keerthana Kapoor",
+  "row": 148,
+  "name": "Gautam Menon",
   "due": 299,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 167,
-  "name": "Jahnavi Joshi",
-  "due": 299,
-  "kind": "clean",
+  "kind": "shop",
   "outcome": "paid",
   "refs": [
-   "636460707614"
+   "636905259101"
   ]
  },
  {
-  "row": 168,
+  "row": 149,
+  "name": "Ananya Trivedi",
+  "due": 499,
+  "kind": "short",
+  "outcome": "short",
+  "refs": [
+   "634815372266"
+  ]
+ },
+ {
+  "row": 150,
   "name": "Sameer Jain",
   "due": 299,
   "kind": "clean",
@@ -1664,17 +1488,7 @@
   ]
  },
  {
-  "row": 169,
-  "name": "Mohit Rao",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635198374018"
-  ]
- },
- {
-  "row": 170,
+  "row": 151,
   "name": "Siddharth Pillai",
   "due": 299,
   "kind": "clean",
@@ -1684,17 +1498,16 @@
   ]
  },
  {
-  "row": 171,
-  "name": "Rachit Iyer",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634815679746"
-  ]
+  "row": 152,
+  "name": "Aryan Nair",
+  "due": 499,
+  "kind": "later",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
  },
  {
-  "row": 172,
+  "row": 153,
   "name": "Sahana Shetty",
   "due": 749,
   "kind": "clean",
@@ -1704,7 +1517,7 @@
   ]
  },
  {
-  "row": 173,
+  "row": 154,
   "name": "Ishaan Trivedi",
   "due": 299,
   "kind": "clean",
@@ -1714,7 +1527,7 @@
   ]
  },
  {
-  "row": 174,
+  "row": 155,
   "name": "Nikhil Desai",
   "due": 299,
   "kind": "clean",
@@ -1724,7 +1537,7 @@
   ]
  },
  {
-  "row": 175,
+  "row": 156,
   "name": "Ritika Thomas",
   "due": 749,
   "kind": "clean",
@@ -1734,7 +1547,7 @@
   ]
  },
  {
-  "row": 176,
+  "row": 157,
   "name": "Charan Singh",
   "due": 749,
   "kind": "clean",
@@ -1744,7 +1557,27 @@
   ]
  },
  {
-  "row": 177,
+  "row": 158,
+  "name": "Charan Krishnan",
+  "due": 749,
+  "kind": "day",
+  "outcome": "paid",
+  "refs": [
+   "636219108114"
+  ]
+ },
+ {
+  "row": 159,
+  "name": "Charan Kaushik",
+  "due": 749,
+  "kind": "day",
+  "outcome": "paid",
+  "refs": [
+   "636637673046"
+  ]
+ },
+ {
+  "row": 160,
   "name": "Janhvi Patil",
   "due": 499,
   "kind": "clean",
@@ -1754,7 +1587,7 @@
   ]
  },
  {
-  "row": 178,
+  "row": 161,
   "name": "Yamini Iyer",
   "due": 749,
   "kind": "clean",
@@ -1764,7 +1597,7 @@
   ]
  },
  {
-  "row": 179,
+  "row": 162,
   "name": "Anirudh Trivedi",
   "due": 299,
   "kind": "clean",
@@ -1774,7 +1607,7 @@
   ]
  },
  {
-  "row": 180,
+  "row": 163,
   "name": "Siddharth Kapoor",
   "due": 499,
   "kind": "clean",
@@ -1784,7 +1617,7 @@
   ]
  },
  {
-  "row": 181,
+  "row": 164,
   "name": "Nandini Kapoor",
   "due": 299,
   "kind": "clean",
@@ -1794,41 +1627,17 @@
   ]
  },
  {
-  "row": 182,
-  "name": "Bhuvan Trivedi",
-  "due": 299,
-  "kind": "twice",
-  "outcome": "paid",
-  "refs": [
-   "634062112595",
-   "634891731240"
-  ],
-  "anyOne": true
- },
- {
-  "row": 183,
-  "name": "Shreya Patil",
+  "row": 165,
+  "name": "Neha Kumar",
   "due": 499,
-  "kind": "twice",
+  "kind": "script",
   "outcome": "paid",
   "refs": [
-   "634797666799",
-   "636908645585"
-  ],
-  "anyOne": true
- },
- {
-  "row": 184,
-  "name": "Tanvi Das",
-  "due": 749,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "635253913226"
+   "636992176636"
   ]
  },
  {
-  "row": 185,
+  "row": 166,
   "name": "Devika Sen",
   "due": 499,
   "kind": "clean",
@@ -1838,7 +1647,7 @@
   ]
  },
  {
-  "row": 186,
+  "row": 167,
   "name": "Janhvi Bhat",
   "due": 299,
   "kind": "clean",
@@ -1848,7 +1657,26 @@
   ]
  },
  {
-  "row": 187,
+  "row": 168,
+  "name": "Zoya Pillai",
+  "due": 749,
+  "kind": "cash",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 169,
+  "name": "Raghav Varma",
+  "due": 749,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "635387371269"
+  ]
+ },
+ {
+  "row": 170,
   "name": "Raghav Ghosh",
   "due": 749,
   "kind": "clean",
@@ -1858,7 +1686,17 @@
   ]
  },
  {
-  "row": 188,
+  "row": 171,
+  "name": "Rachit Iyer",
+  "due": 499,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "636791892884"
+  ]
+ },
+ {
+  "row": 172,
   "name": "Tejas Iyer",
   "due": 499,
   "kind": "clean",
@@ -1868,7 +1706,7 @@
   ]
  },
  {
-  "row": 189,
+  "row": 173,
   "name": "Tanvi Menon",
   "due": 499,
   "kind": "clean",
@@ -1878,27 +1716,17 @@
   ]
  },
  {
-  "row": 190,
-  "name": "Pooja Singh",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636575539104"
-  ]
- },
- {
-  "row": 191,
-  "name": "Madhav Mishra",
+  "row": 174,
+  "name": "Divya Reddy",
   "due": 499,
-  "kind": "noref",
+  "kind": "parent",
   "outcome": "paid",
   "refs": [
-   "636130099669"
+   "635714191271"
   ]
  },
  {
-  "row": 192,
+  "row": 175,
   "name": "Dhruv Gowda",
   "due": 499,
   "kind": "clean",
@@ -1908,7 +1736,7 @@
   ]
  },
  {
-  "row": 193,
+  "row": 176,
   "name": "Megha Ghosh",
   "due": 499,
   "kind": "clean",
@@ -1918,7 +1746,7 @@
   ]
  },
  {
-  "row": 194,
+  "row": 177,
   "name": "Aisha Roy",
   "due": 299,
   "kind": "clean",
@@ -1928,7 +1756,7 @@
   ]
  },
  {
-  "row": 195,
+  "row": 178,
   "name": "Sneha Khan",
   "due": 499,
   "kind": "clean",
@@ -1938,7 +1766,7 @@
   ]
  },
  {
-  "row": 196,
+  "row": 179,
   "name": "Manasa Bose",
   "due": 749,
   "kind": "clean",
@@ -1948,7 +1776,7 @@
   ]
  },
  {
-  "row": 197,
+  "row": 180,
   "name": "Deepika Sharma",
   "due": 749,
   "kind": "clean",
@@ -1958,18 +1786,19 @@
   ]
  },
  {
-  "row": 198,
-  "name": "Megha Naidu",
-  "due": 499,
-  "kind": "reused",
+  "row": 181,
+  "name": "Nikhil Naidu",
+  "due": 299,
+  "kind": "split",
   "outcome": "paid",
   "refs": [
-   "635124555114"
+   "636861140425",
+   "634749728889"
   ],
-  "personOk": true
+  "split": true
  },
  {
-  "row": 199,
+  "row": 182,
   "name": "Raghav Shetty",
   "due": 749,
   "kind": "clean",
@@ -1979,37 +1808,7 @@
   ]
  },
  {
-  "row": 200,
-  "name": "Lakshya Singh",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636278755954"
-  ]
- },
- {
-  "row": 201,
-  "name": "Pranav Reddy",
-  "due": 299,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "634500159086"
-  ]
- },
- {
-  "row": 202,
-  "name": "Devika Desai",
-  "due": 499,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "636935612470"
-  ]
- },
- {
-  "row": 203,
+  "row": 183,
   "name": "Farhan Sharma",
   "due": 299,
   "kind": "clean",
@@ -2019,7 +1818,7 @@
   ]
  },
  {
-  "row": 204,
+  "row": 184,
   "name": "Vidya Thomas",
   "due": 749,
   "kind": "clean",
@@ -2029,7 +1828,7 @@
   ]
  },
  {
-  "row": 205,
+  "row": 185,
   "name": "Jahnavi Yadav",
   "due": 299,
   "kind": "clean",
@@ -2039,7 +1838,7 @@
   ]
  },
  {
-  "row": 206,
+  "row": 186,
   "name": "Sameer Nair",
   "due": 299,
   "kind": "clean",
@@ -2049,7 +1848,25 @@
   ]
  },
  {
-  "row": 207,
+  "row": 187,
+  "name": "Tanvi Patil",
+  "due": 499,
+  "kind": "shop",
+  "outcome": "paid",
+  "refs": [
+   "635164345154"
+  ]
+ },
+ {
+  "row": 188,
+  "name": "Yamini Agarwal",
+  "due": 749,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 189,
   "name": "Akash Sharma",
   "due": 749,
   "kind": "clean",
@@ -2059,17 +1876,7 @@
   ]
  },
  {
-  "row": 208,
-  "name": "Keerthana Pillai",
-  "due": 299,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "635678927667"
-  ]
- },
- {
-  "row": 209,
+  "row": 190,
   "name": "Rohan Gowda",
   "due": 299,
   "kind": "clean",
@@ -2079,16 +1886,7 @@
   ]
  },
  {
-  "row": 210,
-  "name": "Lakshya Ghosh",
-  "due": 499,
-  "kind": "reused",
-  "outcome": "unpaid",
-  "refs": [],
-  "personOk": true
- },
- {
-  "row": 211,
+  "row": 191,
   "name": "Megha Kulkarni",
   "due": 749,
   "kind": "clean",
@@ -2098,17 +1896,16 @@
   ]
  },
  {
-  "row": 212,
-  "name": "Arjun Agarwal",
+  "row": 192,
+  "name": "Dhruv Ghosh",
   "due": 299,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "636430860848"
-  ]
+  "kind": "later",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
  },
  {
-  "row": 213,
+  "row": 193,
   "name": "Pranav Patil",
   "due": 749,
   "kind": "clean",
@@ -2118,7 +1915,49 @@
   ]
  },
  {
-  "row": 214,
+  "row": 194,
+  "name": "Shreya Agarwal",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635498424000"
+  ]
+ },
+ {
+  "row": 195,
+  "name": "Rahul Reddy",
+  "due": 499,
+  "kind": "split",
+  "outcome": "paid",
+  "refs": [
+   "635412692483",
+   "636712876228"
+  ],
+  "split": true
+ },
+ {
+  "row": 196,
+  "name": "Keerthana Saxena",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635512953150"
+  ]
+ },
+ {
+  "row": 197,
+  "name": "Pallavi Rao",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635498424000"
+  ]
+ },
+ {
+  "row": 198,
   "name": "Mohit Menon",
   "due": 299,
   "kind": "clean",
@@ -2128,7 +1967,17 @@
   ]
  },
  {
-  "row": 215,
+  "row": 199,
+  "name": "Pallavi Naidu",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "635512953150"
+  ]
+ },
+ {
+  "row": 200,
   "name": "Keerthana Joshi",
   "due": 299,
   "kind": "clean",
@@ -2138,7 +1987,7 @@
   ]
  },
  {
-  "row": 216,
+  "row": 201,
   "name": "Keerthana Bose",
   "due": 499,
   "kind": "clean",
@@ -2148,7 +1997,7 @@
   ]
  },
  {
-  "row": 217,
+  "row": 202,
   "name": "Naveen Joshi",
   "due": 749,
   "kind": "clean",
@@ -2158,7 +2007,7 @@
   ]
  },
  {
-  "row": 218,
+  "row": 203,
   "name": "Aryan Verma",
   "due": 749,
   "kind": "clean",
@@ -2168,7 +2017,7 @@
   ]
  },
  {
-  "row": 219,
+  "row": 204,
   "name": "Raghav Kulkarni",
   "due": 299,
   "kind": "clean",
@@ -2178,17 +2027,7 @@
   ]
  },
  {
-  "row": 220,
-  "name": "Yash Fernandes",
-  "due": 499,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "636872756053"
-  ]
- },
- {
-  "row": 221,
+  "row": 205,
   "name": "Vaishnavi Kumar",
   "due": 299,
   "kind": "clean",
@@ -2198,7 +2037,7 @@
   ]
  },
  {
-  "row": 222,
+  "row": 206,
   "name": "Varun Varma",
   "due": 299,
   "kind": "clean",
@@ -2208,7 +2047,17 @@
   ]
  },
  {
-  "row": 223,
+  "row": 207,
+  "name": "Akash Kulkarni",
+  "due": 749,
+  "kind": "shop",
+  "outcome": "paid",
+  "refs": [
+   "635674003748"
+  ]
+ },
+ {
+  "row": 208,
   "name": "Sameer Menon",
   "due": 299,
   "kind": "clean",
@@ -2218,7 +2067,7 @@
   ]
  },
  {
-  "row": 224,
+  "row": 209,
   "name": "Esha Trivedi",
   "due": 299,
   "kind": "clean",
@@ -2228,7 +2077,17 @@
   ]
  },
  {
-  "row": 225,
+  "row": 210,
+  "name": "Vidya Gowda",
+  "due": 299,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "634799872402"
+  ]
+ },
+ {
+  "row": 211,
   "name": "Kavya Sen",
   "due": 299,
   "kind": "clean",
@@ -2238,7 +2097,7 @@
   ]
  },
  {
-  "row": 226,
+  "row": 212,
   "name": "Devika Shetty",
   "due": 499,
   "kind": "clean",
@@ -2248,7 +2107,7 @@
   ]
  },
  {
-  "row": 227,
+  "row": 213,
   "name": "Varun Pai",
   "due": 499,
   "kind": "clean",
@@ -2258,17 +2117,16 @@
   ]
  },
  {
-  "row": 228,
+  "row": 214,
   "name": "Tanvi Sharma",
   "due": 499,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "634090052947"
-  ]
+  "kind": "later",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
  },
  {
-  "row": 229,
+  "row": 215,
   "name": "Anjali Ghosh",
   "due": 299,
   "kind": "clean",
@@ -2278,17 +2136,7 @@
   ]
  },
  {
-  "row": 230,
-  "name": "Jahnavi Roy",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636564439659"
-  ]
- },
- {
-  "row": 231,
+  "row": 216,
   "name": "Aisha Shetty",
   "due": 749,
   "kind": "clean",
@@ -2298,17 +2146,17 @@
   ]
  },
  {
-  "row": 232,
+  "row": 217,
   "name": "Yamini Mehta",
   "due": 499,
-  "kind": "typo",
+  "kind": "parent",
   "outcome": "paid",
   "refs": [
-   "635673140453"
+   "635731404536"
   ]
  },
  {
-  "row": 233,
+  "row": 218,
   "name": "Shreya Desai",
   "due": 499,
   "kind": "clean",
@@ -2318,7 +2166,7 @@
   ]
  },
  {
-  "row": 234,
+  "row": 219,
   "name": "Nandini Patel",
   "due": 299,
   "kind": "clean",
@@ -2328,7 +2176,7 @@
   ]
  },
  {
-  "row": 235,
+  "row": 220,
   "name": "Aisha Mishra",
   "due": 499,
   "kind": "clean",
@@ -2338,7 +2186,7 @@
   ]
  },
  {
-  "row": 236,
+  "row": 221,
   "name": "Pooja Jain",
   "due": 299,
   "kind": "clean",
@@ -2348,17 +2196,7 @@
   ]
  },
  {
-  "row": 237,
-  "name": "Kiran Rao",
-  "due": 299,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "635039223855"
-  ]
- },
- {
-  "row": 238,
+  "row": 222,
   "name": "Divya Kumar",
   "due": 499,
   "kind": "clean",
@@ -2368,7 +2206,17 @@
   ]
  },
  {
-  "row": 239,
+  "row": 223,
+  "name": "Zubin Agarwal",
+  "due": 749,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "635100418768"
+  ]
+ },
+ {
+  "row": 224,
   "name": "Bhavana Naidu",
   "due": 499,
   "kind": "clean",
@@ -2378,7 +2226,7 @@
   ]
  },
  {
-  "row": 240,
+  "row": 225,
   "name": "Gautam Naidu",
   "due": 299,
   "kind": "clean",
@@ -2388,7 +2236,7 @@
   ]
  },
  {
-  "row": 241,
+  "row": 226,
   "name": "Rahul Rao",
   "due": 299,
   "kind": "clean",
@@ -2398,7 +2246,27 @@
   ]
  },
  {
-  "row": 242,
+  "row": 227,
+  "name": "Ritika Dutta",
+  "due": 749,
+  "kind": "reused",
+  "outcome": "paid",
+  "refs": [
+   "635325819563"
+  ],
+  "personOk": true
+ },
+ {
+  "row": 228,
+  "name": "Divya Kapoor",
+  "due": 749,
+  "kind": "reused",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 229,
   "name": "Varun Reddy",
   "due": 749,
   "kind": "clean",
@@ -2408,17 +2276,7 @@
   ]
  },
  {
-  "row": 243,
-  "name": "Karan Hegde",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634387807352"
-  ]
- },
- {
-  "row": 244,
+  "row": 230,
   "name": "Farhan Naidu",
   "due": 499,
   "kind": "clean",
@@ -2428,17 +2286,7 @@
   ]
  },
  {
-  "row": 245,
-  "name": "Shreya Yadav",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635839925329"
-  ]
- },
- {
-  "row": 246,
+  "row": 231,
   "name": "Madhav Varma",
   "due": 499,
   "kind": "clean",
@@ -2448,17 +2296,7 @@
   ]
  },
  {
-  "row": 247,
-  "name": "Ishaan Roy",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636919665480"
-  ]
- },
- {
-  "row": 248,
+  "row": 232,
   "name": "Janhvi Rao",
   "due": 299,
   "kind": "clean",
@@ -2468,7 +2306,19 @@
   ]
  },
  {
-  "row": 249,
+  "row": 233,
+  "name": "Vikram Kapoor",
+  "due": 749,
+  "kind": "split",
+  "outcome": "paid",
+  "refs": [
+   "634581416291",
+   "636742160674"
+  ],
+  "split": true
+ },
+ {
+  "row": 234,
   "name": "Bhavana Roy",
   "due": 749,
   "kind": "clean",
@@ -2478,7 +2328,7 @@
   ]
  },
  {
-  "row": 250,
+  "row": 235,
   "name": "Devika Agarwal",
   "due": 299,
   "kind": "clean",
@@ -2488,17 +2338,17 @@
   ]
  },
  {
-  "row": 251,
-  "name": "Kiran Patil",
-  "due": 749,
-  "kind": "group",
+  "row": 236,
+  "name": "Harsh Shah",
+  "due": 499,
+  "kind": "parent",
   "outcome": "paid",
   "refs": [
-   "635839925329"
+   "634834883096"
   ]
  },
  {
-  "row": 252,
+  "row": 237,
   "name": "Reema Kapoor",
   "due": 749,
   "kind": "clean",
@@ -2508,15 +2358,17 @@
   ]
  },
  {
-  "row": 253,
-  "name": "Ananya Bhat",
-  "due": 499,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
+  "row": 238,
+  "name": "Manasa Patel",
+  "due": 299,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "636234678927"
+  ]
  },
  {
-  "row": 254,
+  "row": 239,
   "name": "Uma Kulkarni",
   "due": 749,
   "kind": "clean",
@@ -2526,7 +2378,7 @@
   ]
  },
  {
-  "row": 255,
+  "row": 240,
   "name": "Dhruv Roy",
   "due": 299,
   "kind": "clean",
@@ -2536,17 +2388,27 @@
   ]
  },
  {
-  "row": 256,
-  "name": "Karan Dutta",
+  "row": 241,
+  "name": "Rahul Bhat",
   "due": 499,
-  "kind": "group",
+  "kind": "noref",
   "outcome": "paid",
   "refs": [
-   "634866440389"
+   "635878073529"
   ]
  },
  {
-  "row": 257,
+  "row": 242,
+  "name": "Sameer Khan",
+  "due": 299,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "636234678927"
+  ]
+ },
+ {
+  "row": 243,
   "name": "Naveen Sharma",
   "due": 299,
   "kind": "clean",
@@ -2556,7 +2418,7 @@
   ]
  },
  {
-  "row": 258,
+  "row": 244,
   "name": "Anirudh Shah",
   "due": 299,
   "kind": "clean",
@@ -2566,17 +2428,7 @@
   ]
  },
  {
-  "row": 259,
-  "name": "Anirudh Shetty",
-  "due": 499,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "634866440389"
-  ]
- },
- {
-  "row": 260,
+  "row": 245,
   "name": "Keerthana Naidu",
   "due": 749,
   "kind": "clean",
@@ -2586,7 +2438,7 @@
   ]
  },
  {
-  "row": 261,
+  "row": 246,
   "name": "Vikram Dutta",
   "due": 299,
   "kind": "clean",
@@ -2596,7 +2448,7 @@
   ]
  },
  {
-  "row": 262,
+  "row": 247,
   "name": "Srinidhi Hegde",
   "due": 299,
   "kind": "clean",
@@ -2606,27 +2458,27 @@
   ]
  },
  {
-  "row": 263,
-  "name": "Tejas Bhat",
+  "row": 248,
+  "name": "Vaishnavi Chandra",
   "due": 499,
-  "kind": "short",
-  "outcome": "short",
-  "refs": [
-   "636718153705"
-  ]
- },
- {
-  "row": 264,
-  "name": "Tejas Varma",
-  "due": 499,
-  "kind": "group",
+  "kind": "clean",
   "outcome": "paid",
   "refs": [
-   "634866440389"
+   "634265088907"
   ]
  },
  {
-  "row": 265,
+  "row": 249,
+  "name": "Kiran Mishra",
+  "due": 499,
+  "kind": "nick",
+  "outcome": "paid",
+  "refs": [
+   "634852090624"
+  ]
+ },
+ {
+  "row": 250,
   "name": "Vaishnavi Reddy",
   "due": 749,
   "kind": "clean",
@@ -2636,7 +2488,7 @@
   ]
  },
  {
-  "row": 266,
+  "row": 251,
   "name": "Nikhil Rao",
   "due": 499,
   "kind": "clean",
@@ -2646,7 +2498,7 @@
   ]
  },
  {
-  "row": 267,
+  "row": 252,
   "name": "Megha Gowda",
   "due": 749,
   "kind": "clean",
@@ -2656,7 +2508,7 @@
   ]
  },
  {
-  "row": 268,
+  "row": 253,
   "name": "Bhavana Bose",
   "due": 749,
   "kind": "clean",
@@ -2666,7 +2518,7 @@
   ]
  },
  {
-  "row": 269,
+  "row": 254,
   "name": "Vaishnavi Roy",
   "due": 499,
   "kind": "clean",
@@ -2676,7 +2528,7 @@
   ]
  },
  {
-  "row": 270,
+  "row": 255,
   "name": "Bhavana Sen",
   "due": 299,
   "kind": "clean",
@@ -2686,7 +2538,7 @@
   ]
  },
  {
-  "row": 271,
+  "row": 256,
   "name": "Jahnavi Mehta",
   "due": 749,
   "kind": "clean",
@@ -2696,17 +2548,7 @@
   ]
  },
  {
-  "row": 272,
-  "name": "Mohit Agarwal",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636527163016"
-  ]
- },
- {
-  "row": 273,
+  "row": 257,
   "name": "Sahana Chandra",
   "due": 499,
   "kind": "clean",
@@ -2716,7 +2558,7 @@
   ]
  },
  {
-  "row": 274,
+  "row": 258,
   "name": "Tejas Kumar",
   "due": 299,
   "kind": "clean",
@@ -2726,7 +2568,17 @@
   ]
  },
  {
-  "row": 275,
+  "row": 259,
+  "name": "Aisha Khan",
+  "due": 749,
+  "kind": "ending",
+  "outcome": "paid",
+  "refs": [
+   "634239009011"
+  ]
+ },
+ {
+  "row": 260,
   "name": "Rahul Thomas",
   "due": 299,
   "kind": "clean",
@@ -2736,7 +2588,7 @@
   ]
  },
  {
-  "row": 276,
+  "row": 261,
   "name": "Lavanya Saxena",
   "due": 499,
   "kind": "clean",
@@ -2746,7 +2598,7 @@
   ]
  },
  {
-  "row": 277,
+  "row": 262,
   "name": "Neha Desai",
   "due": 499,
   "kind": "clean",
@@ -2756,7 +2608,17 @@
   ]
  },
  {
-  "row": 278,
+  "row": 263,
+  "name": "Pranav Sen",
+  "due": 749,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "634236926804"
+  ]
+ },
+ {
+  "row": 264,
   "name": "Rachit Reddy",
   "due": 499,
   "kind": "clean",
@@ -2766,17 +2628,19 @@
   ]
  },
  {
-  "row": 279,
+  "row": 265,
   "name": "Gautam Khan",
   "due": 299,
-  "kind": "noref",
+  "kind": "split",
   "outcome": "paid",
   "refs": [
-   "635302265219"
-  ]
+   "636530226521",
+   "635182996785"
+  ],
+  "split": true
  },
  {
-  "row": 280,
+  "row": 266,
   "name": "Janhvi Desai",
   "due": 499,
   "kind": "clean",
@@ -2786,7 +2650,7 @@
   ]
  },
  {
-  "row": 281,
+  "row": 267,
   "name": "Naveen Sen",
   "due": 299,
   "kind": "clean",
@@ -2796,7 +2660,7 @@
   ]
  },
  {
-  "row": 282,
+  "row": 268,
   "name": "Madhav Shetty",
   "due": 299,
   "kind": "clean",
@@ -2806,7 +2670,7 @@
   ]
  },
  {
-  "row": 283,
+  "row": 269,
   "name": "Keerthana Mehta",
   "due": 749,
   "kind": "clean",
@@ -2816,7 +2680,7 @@
   ]
  },
  {
-  "row": 284,
+  "row": 270,
   "name": "Janhvi Kulkarni",
   "due": 499,
   "kind": "clean",
@@ -2826,17 +2690,7 @@
   ]
  },
  {
-  "row": 285,
-  "name": "Gautam Kapoor",
-  "due": 749,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "635450545121"
-  ]
- },
- {
-  "row": 286,
+  "row": 271,
   "name": "Nandini Patil",
   "due": 749,
   "kind": "clean",
@@ -2846,7 +2700,7 @@
   ]
  },
  {
-  "row": 287,
+  "row": 272,
   "name": "Yamini Prasad",
   "due": 299,
   "kind": "clean",
@@ -2856,7 +2710,7 @@
   ]
  },
  {
-  "row": 288,
+  "row": 273,
   "name": "Pooja Pai",
   "due": 749,
   "kind": "clean",
@@ -2866,7 +2720,7 @@
   ]
  },
  {
-  "row": 289,
+  "row": 274,
   "name": "Aryan Sharma",
   "due": 499,
   "kind": "clean",
@@ -2876,7 +2730,7 @@
   ]
  },
  {
-  "row": 290,
+  "row": 275,
   "name": "Sameer Bose",
   "due": 749,
   "kind": "clean",
@@ -2886,7 +2740,7 @@
   ]
  },
  {
-  "row": 291,
+  "row": 276,
   "name": "Siddharth Khan",
   "due": 749,
   "kind": "clean",
@@ -2896,7 +2750,17 @@
   ]
  },
  {
-  "row": 292,
+  "row": 277,
+  "name": "Keerthana Patel",
+  "due": 749,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "634580752716"
+  ]
+ },
+ {
+  "row": 278,
   "name": "Jahnavi Kapoor",
   "due": 299,
   "kind": "clean",
@@ -2906,7 +2770,7 @@
   ]
  },
  {
-  "row": 293,
+  "row": 279,
   "name": "Krithika Patil",
   "due": 749,
   "kind": "clean",
@@ -2916,7 +2780,25 @@
   ]
  },
  {
-  "row": 294,
+  "row": 280,
+  "name": "Ishaan Thomas",
+  "due": 299,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 281,
+  "name": "Zubin Naidu",
+  "due": 749,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "636012962241"
+  ]
+ },
+ {
+  "row": 282,
   "name": "Tejas Rao",
   "due": 299,
   "kind": "clean",
@@ -2926,7 +2808,17 @@
   ]
  },
  {
-  "row": 295,
+  "row": 283,
+  "name": "Madhav Sharma",
+  "due": 749,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "636012962241"
+  ]
+ },
+ {
+  "row": 284,
   "name": "Charan Rao",
   "due": 299,
   "kind": "clean",
@@ -2936,17 +2828,7 @@
   ]
  },
  {
-  "row": 296,
-  "name": "Farhan Verma",
-  "due": 299,
-  "kind": "short",
-  "outcome": "short",
-  "refs": [
-   "635138862160"
-  ]
- },
- {
-  "row": 297,
+  "row": 285,
   "name": "Manasa Fernandes",
   "due": 299,
   "kind": "clean",
@@ -2956,7 +2838,7 @@
   ]
  },
  {
-  "row": 298,
+  "row": 286,
   "name": "Naveen Kumar",
   "due": 499,
   "kind": "clean",
@@ -2966,17 +2848,7 @@
   ]
  },
  {
-  "row": 299,
-  "name": "Yamini Yadav",
-  "due": 499,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "634058975092"
-  ]
- },
- {
-  "row": 300,
+  "row": 287,
   "name": "Dhruv Pai",
   "due": 749,
   "kind": "clean",
@@ -2986,7 +2858,17 @@
   ]
  },
  {
-  "row": 301,
+  "row": 288,
+  "name": "Tejas Jain",
+  "due": 499,
+  "kind": "script",
+  "outcome": "paid",
+  "refs": [
+   "636351512528"
+  ]
+ },
+ {
+  "row": 289,
   "name": "Pooja Joshi",
   "due": 299,
   "kind": "clean",
@@ -2996,17 +2878,7 @@
   ]
  },
  {
-  "row": 302,
-  "name": "Siddharth Mehta",
-  "due": 749,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "636954935786"
-  ]
- },
- {
-  "row": 303,
+  "row": 290,
   "name": "Madhav Singh",
   "due": 299,
   "kind": "clean",
@@ -3016,7 +2888,7 @@
   ]
  },
  {
-  "row": 304,
+  "row": 291,
   "name": "Anjali Sharma",
   "due": 299,
   "kind": "clean",
@@ -3026,7 +2898,7 @@
   ]
  },
  {
-  "row": 305,
+  "row": 292,
   "name": "Anjali Singh",
   "due": 749,
   "kind": "clean",
@@ -3036,17 +2908,27 @@
   ]
  },
  {
-  "row": 306,
-  "name": "Madhav Naidu",
-  "due": 299,
-  "kind": "parent",
+  "row": 293,
+  "name": "Srinidhi Prasad",
+  "due": 749,
+  "kind": "clean",
   "outcome": "paid",
   "refs": [
-   "636736365208"
+   "635070763485"
   ]
  },
  {
-  "row": 307,
+  "row": 294,
+  "name": "Raghav Yadav",
+  "due": 749,
+  "kind": "nick",
+  "outcome": "paid",
+  "refs": [
+   "635890798024"
+  ]
+ },
+ {
+  "row": 295,
   "name": "Divya Khan",
   "due": 749,
   "kind": "clean",
@@ -3056,29 +2938,26 @@
   ]
  },
  {
-  "row": 308,
-  "name": "Srinidhi Krishnan",
-  "due": 749,
-  "kind": "twins",
+  "row": 296,
+  "name": "Madhav Patil",
+  "due": 299,
+  "kind": "typo",
   "outcome": "paid",
   "refs": [
-   "635633193129"
-  ],
-  "mustAsk": true
+   "636789919665"
+  ]
  },
  {
-  "row": 309,
-  "name": "Srinidhi Kaushik",
+  "row": 297,
+  "name": "Utkarsh Saxena",
   "due": 749,
-  "kind": "twins",
-  "outcome": "paid",
-  "refs": [
-   "636716748999"
-  ],
-  "mustAsk": true
+  "kind": "later",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
  },
  {
-  "row": 310,
+  "row": 298,
   "name": "Tanvi Shetty",
   "due": 749,
   "kind": "clean",
@@ -3088,7 +2967,7 @@
   ]
  },
  {
-  "row": 311,
+  "row": 299,
   "name": "Bhavana Dutta",
   "due": 499,
   "kind": "clean",
@@ -3098,7 +2977,7 @@
   ]
  },
  {
-  "row": 312,
+  "row": 300,
   "name": "Devika Pai",
   "due": 749,
   "kind": "clean",
@@ -3108,7 +2987,7 @@
   ]
  },
  {
-  "row": 313,
+  "row": 301,
   "name": "Arjun Dutta",
   "due": 749,
   "kind": "clean",
@@ -3118,7 +2997,17 @@
   ]
  },
  {
-  "row": 314,
+  "row": 302,
+  "name": "Lavanya Patil",
+  "due": 499,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "636404487934"
+  ]
+ },
+ {
+  "row": 303,
   "name": "Yash Kulkarni",
   "due": 499,
   "kind": "clean",
@@ -3128,17 +3017,18 @@
   ]
  },
  {
-  "row": 315,
-  "name": "Megha Das",
-  "due": 299,
-  "kind": "noref",
+  "row": 304,
+  "name": "Yamini Hegde",
+  "due": 499,
+  "kind": "reused",
   "outcome": "paid",
   "refs": [
-   "635448365784"
-  ]
+   "634840999876"
+  ],
+  "personOk": true
  },
  {
-  "row": 316,
+  "row": 305,
   "name": "Farhan Roy",
   "due": 299,
   "kind": "clean",
@@ -3148,7 +3038,27 @@
   ]
  },
  {
-  "row": 317,
+  "row": 306,
+  "name": "Aryan Varma",
+  "due": 749,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "634720455141"
+  ]
+ },
+ {
+  "row": 307,
+  "name": "Pranav Fernandes",
+  "due": 749,
+  "kind": "short",
+  "outcome": "short",
+  "refs": [
+   "635143069993"
+  ]
+ },
+ {
+  "row": 308,
   "name": "Nandini Joshi",
   "due": 299,
   "kind": "clean",
@@ -3158,17 +3068,7 @@
   ]
  },
  {
-  "row": 318,
-  "name": "Harsh Kapoor",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635232593006"
-  ]
- },
- {
-  "row": 319,
+  "row": 309,
   "name": "Lakshya Prasad",
   "due": 749,
   "kind": "clean",
@@ -3178,7 +3078,7 @@
   ]
  },
  {
-  "row": 320,
+  "row": 310,
   "name": "Siddharth Desai",
   "due": 749,
   "kind": "clean",
@@ -3188,7 +3088,7 @@
   ]
  },
  {
-  "row": 321,
+  "row": 311,
   "name": "Gautam Hegde",
   "due": 749,
   "kind": "clean",
@@ -3198,7 +3098,7 @@
   ]
  },
  {
-  "row": 322,
+  "row": 312,
   "name": "Vidya Khan",
   "due": 749,
   "kind": "clean",
@@ -3208,7 +3108,16 @@
   ]
  },
  {
-  "row": 323,
+  "row": 313,
+  "name": "Harsh Das",
+  "due": 499,
+  "kind": "reused",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 314,
   "name": "Prerna Prasad",
   "due": 749,
   "kind": "clean",
@@ -3218,7 +3127,7 @@
   ]
  },
  {
-  "row": 324,
+  "row": 315,
   "name": "Sameer Thomas",
   "due": 499,
   "kind": "clean",
@@ -3228,7 +3137,7 @@
   ]
  },
  {
-  "row": 325,
+  "row": 316,
   "name": "Dhruv Bhat",
   "due": 499,
   "kind": "clean",
@@ -3238,7 +3147,7 @@
   ]
  },
  {
-  "row": 326,
+  "row": 317,
   "name": "Ishaan Joshi",
   "due": 299,
   "kind": "clean",
@@ -3248,7 +3157,7 @@
   ]
  },
  {
-  "row": 327,
+  "row": 318,
   "name": "Uma Dutta",
   "due": 499,
   "kind": "clean",
@@ -3258,17 +3167,7 @@
   ]
  },
  {
-  "row": 328,
-  "name": "Zubin Shah",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635338502080"
-  ]
- },
- {
-  "row": 329,
+  "row": 319,
   "name": "Utkarsh Khan",
   "due": 299,
   "kind": "clean",
@@ -3278,7 +3177,7 @@
   ]
  },
  {
-  "row": 330,
+  "row": 320,
   "name": "Yamini Joshi",
   "due": 299,
   "kind": "clean",
@@ -3288,7 +3187,7 @@
   ]
  },
  {
-  "row": 331,
+  "row": 321,
   "name": "Mohit Desai",
   "due": 749,
   "kind": "clean",
@@ -3298,17 +3197,7 @@
   ]
  },
  {
-  "row": 332,
-  "name": "Akash Reddy",
-  "due": 749,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "636288417905"
-  ]
- },
- {
-  "row": 333,
+  "row": 322,
   "name": "Sanjana Agarwal",
   "due": 499,
   "kind": "clean",
@@ -3318,18 +3207,17 @@
   ]
  },
  {
-  "row": 334,
-  "name": "Reema Verma",
+  "row": 323,
+  "name": "Manasa Naidu",
   "due": 749,
-  "kind": "reused",
+  "kind": "noref",
   "outcome": "paid",
   "refs": [
-   "635735238075"
-  ],
-  "personOk": true
+   "636600671655"
+  ]
  },
  {
-  "row": 335,
+  "row": 324,
   "name": "Deepika Khan",
   "due": 299,
   "kind": "clean",
@@ -3339,7 +3227,7 @@
   ]
  },
  {
-  "row": 336,
+  "row": 325,
   "name": "Pranav Joshi",
   "due": 499,
   "kind": "clean",
@@ -3349,17 +3237,7 @@
   ]
  },
  {
-  "row": 337,
-  "name": "Nisha Saxena",
-  "due": 299,
-  "kind": "typo",
-  "outcome": "paid",
-  "refs": [
-   "635633577635"
-  ]
- },
- {
-  "row": 338,
+  "row": 326,
   "name": "Zoya Saxena",
   "due": 499,
   "kind": "clean",
@@ -3369,7 +3247,7 @@
   ]
  },
  {
-  "row": 339,
+  "row": 327,
   "name": "Divya Trivedi",
   "due": 299,
   "kind": "clean",
@@ -3379,7 +3257,17 @@
   ]
  },
  {
-  "row": 340,
+  "row": 328,
+  "name": "Arjun Joshi",
+  "due": 749,
+  "kind": "script",
+  "outcome": "paid",
+  "refs": [
+   "636328707673"
+  ]
+ },
+ {
+  "row": 329,
   "name": "Uma Kamath",
   "due": 299,
   "kind": "clean",
@@ -3389,16 +3277,7 @@
   ]
  },
  {
-  "row": 341,
-  "name": "Krithika Sen",
-  "due": 749,
-  "kind": "reused",
-  "outcome": "unpaid",
-  "refs": [],
-  "personOk": true
- },
- {
-  "row": 342,
+  "row": 330,
   "name": "Lakshya Trivedi",
   "due": 299,
   "kind": "clean",
@@ -3408,7 +3287,17 @@
   ]
  },
  {
-  "row": 343,
+  "row": 331,
+  "name": "Krithika Fernandes",
+  "due": 299,
+  "kind": "clean",
+  "outcome": "paid",
+  "refs": [
+   "634118919915"
+  ]
+ },
+ {
+  "row": 332,
   "name": "Harini Patil",
   "due": 749,
   "kind": "clean",
@@ -3418,7 +3307,27 @@
   ]
  },
  {
-  "row": 344,
+  "row": 333,
+  "name": "Rachit Kumar",
+  "due": 299,
+  "kind": "nick",
+  "outcome": "paid",
+  "refs": [
+   "635313253334"
+  ]
+ },
+ {
+  "row": 334,
+  "name": "Lavanya Pillai",
+  "due": 749,
+  "kind": "shop",
+  "outcome": "paid",
+  "refs": [
+   "636640184026"
+  ]
+ },
+ {
+  "row": 335,
   "name": "Divya Bhat",
   "due": 299,
   "kind": "clean",
@@ -3428,7 +3337,7 @@
   ]
  },
  {
-  "row": 345,
+  "row": 336,
   "name": "Vaishnavi Sharma",
   "due": 749,
   "kind": "clean",
@@ -3438,7 +3347,7 @@
   ]
  },
  {
-  "row": 346,
+  "row": 337,
   "name": "Lavanya Joshi",
   "due": 499,
   "kind": "clean",
@@ -3448,7 +3357,7 @@
   ]
  },
  {
-  "row": 347,
+  "row": 338,
   "name": "Harsh Reddy",
   "due": 299,
   "kind": "clean",
@@ -3458,17 +3367,7 @@
   ]
  },
  {
-  "row": 348,
-  "name": "Uma Jain",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634674398067"
-  ]
- },
- {
-  "row": 349,
+  "row": 339,
   "name": "Esha Singh",
   "due": 749,
   "kind": "clean",
@@ -3478,7 +3377,15 @@
   ]
  },
  {
-  "row": 350,
+  "row": 340,
+  "name": "Zoya Reddy",
+  "due": 299,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 341,
   "name": "Yamini Verma",
   "due": 499,
   "kind": "clean",
@@ -3488,17 +3395,17 @@
   ]
  },
  {
-  "row": 351,
+  "row": 342,
   "name": "Harini Shah",
   "due": 749,
-  "kind": "clean",
+  "kind": "typo",
   "outcome": "paid",
   "refs": [
    "634860285380"
   ]
  },
  {
-  "row": 352,
+  "row": 343,
   "name": "Karan Roy",
   "due": 299,
   "kind": "clean",
@@ -3508,37 +3415,7 @@
   ]
  },
  {
-  "row": 353,
-  "name": "Vikram Das",
-  "due": 499,
-  "kind": "short",
-  "outcome": "short",
-  "refs": [
-   "635395371253"
-  ]
- },
- {
-  "row": 354,
-  "name": "Reema Varma",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634383942220"
-  ]
- },
- {
-  "row": 355,
-  "name": "Siddharth Jain",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636343325124"
-  ]
- },
- {
-  "row": 356,
+  "row": 344,
   "name": "Tanvi Prasad",
   "due": 749,
   "kind": "clean",
@@ -3548,7 +3425,7 @@
   ]
  },
  {
-  "row": 357,
+  "row": 345,
   "name": "Esha Gowda",
   "due": 749,
   "kind": "clean",
@@ -3558,7 +3435,7 @@
   ]
  },
  {
-  "row": 358,
+  "row": 346,
   "name": "Uma Thomas",
   "due": 749,
   "kind": "clean",
@@ -3568,7 +3445,7 @@
   ]
  },
  {
-  "row": 359,
+  "row": 347,
   "name": "Gautam Patil",
   "due": 299,
   "kind": "clean",
@@ -3578,7 +3455,7 @@
   ]
  },
  {
-  "row": 360,
+  "row": 348,
   "name": "Aisha Menon",
   "due": 299,
   "kind": "clean",
@@ -3588,7 +3465,27 @@
   ]
  },
  {
-  "row": 361,
+  "row": 349,
+  "name": "Krithika Kaushik",
+  "due": 299,
+  "kind": "day",
+  "outcome": "paid",
+  "refs": [
+   "636242092520"
+  ]
+ },
+ {
+  "row": 350,
+  "name": "Krithika Krishnan",
+  "due": 299,
+  "kind": "day",
+  "outcome": "paid",
+  "refs": [
+   "635215910031"
+  ]
+ },
+ {
+  "row": 351,
   "name": "Yamini Trivedi",
   "due": 499,
   "kind": "clean",
@@ -3598,7 +3495,7 @@
   ]
  },
  {
-  "row": 362,
+  "row": 352,
   "name": "Karan Kamath",
   "due": 749,
   "kind": "clean",
@@ -3608,7 +3505,17 @@
   ]
  },
  {
-  "row": 363,
+  "row": 353,
+  "name": "Vidya Prasad",
+  "due": 499,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "634076955479"
+  ]
+ },
+ {
+  "row": 354,
   "name": "Krithika Iyer",
   "due": 749,
   "kind": "clean",
@@ -3618,7 +3525,7 @@
   ]
  },
  {
-  "row": 364,
+  "row": 355,
   "name": "Janhvi Verma",
   "due": 499,
   "kind": "clean",
@@ -3628,27 +3535,7 @@
   ]
  },
  {
-  "row": 365,
-  "name": "Aisha Chandra",
-  "due": 499,
-  "kind": "parent",
-  "outcome": "paid",
-  "refs": [
-   "636099446276"
-  ]
- },
- {
-  "row": 366,
-  "name": "Utkarsh Patil",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634013517212"
-  ]
- },
- {
-  "row": 367,
+  "row": 356,
   "name": "Nisha Kulkarni",
   "due": 299,
   "kind": "clean",
@@ -3658,7 +3545,7 @@
   ]
  },
  {
-  "row": 368,
+  "row": 357,
   "name": "Aryan Rao",
   "due": 499,
   "kind": "clean",
@@ -3668,7 +3555,17 @@
   ]
  },
  {
-  "row": 369,
+  "row": 358,
+  "name": "Kavya Verma",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "634166386954"
+  ]
+ },
+ {
+  "row": 359,
   "name": "Bhavana Khan",
   "due": 499,
   "kind": "clean",
@@ -3678,25 +3575,27 @@
   ]
  },
  {
-  "row": 370,
-  "name": "Tanvi Sen",
+  "row": 360,
+  "name": "Charan Bhat",
   "due": 499,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 371,
-  "name": "Tanvi Thomas",
-  "due": 499,
-  "kind": "typo",
+  "kind": "group",
   "outcome": "paid",
   "refs": [
-   "635902111206"
+   "634166386954"
   ]
  },
  {
-  "row": 372,
+  "row": 361,
+  "name": "Aisha Patil",
+  "due": 499,
+  "kind": "group",
+  "outcome": "paid",
+  "refs": [
+   "634166386954"
+  ]
+ },
+ {
+  "row": 362,
   "name": "Esha Hegde",
   "due": 299,
   "kind": "clean",
@@ -3706,7 +3605,7 @@
   ]
  },
  {
-  "row": 373,
+  "row": 363,
   "name": "Anjali Mishra",
   "due": 749,
   "kind": "clean",
@@ -3716,7 +3615,7 @@
   ]
  },
  {
-  "row": 374,
+  "row": 364,
   "name": "Rahul Varma",
   "due": 749,
   "kind": "clean",
@@ -3726,7 +3625,7 @@
   ]
  },
  {
-  "row": 375,
+  "row": 365,
   "name": "Meera Shah",
   "due": 749,
   "kind": "clean",
@@ -3736,7 +3635,17 @@
   ]
  },
  {
-  "row": 376,
+  "row": 366,
+  "name": "Lakshya Desai",
+  "due": 749,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "635917864189"
+  ]
+ },
+ {
+  "row": 367,
   "name": "Sameer Saxena",
   "due": 499,
   "kind": "clean",
@@ -3746,7 +3655,7 @@
   ]
  },
  {
-  "row": 377,
+  "row": 368,
   "name": "Sameer Gowda",
   "due": 499,
   "kind": "clean",
@@ -3756,7 +3665,7 @@
   ]
  },
  {
-  "row": 378,
+  "row": 369,
   "name": "Zubin Rao",
   "due": 299,
   "kind": "clean",
@@ -3766,7 +3675,7 @@
   ]
  },
  {
-  "row": 379,
+  "row": 370,
   "name": "Nikhil Yadav",
   "due": 299,
   "kind": "clean",
@@ -3776,7 +3685,7 @@
   ]
  },
  {
-  "row": 380,
+  "row": 371,
   "name": "Yamini Shetty",
   "due": 499,
   "kind": "clean",
@@ -3786,7 +3695,7 @@
   ]
  },
  {
-  "row": 381,
+  "row": 372,
   "name": "Arjun Jain",
   "due": 749,
   "kind": "clean",
@@ -3796,7 +3705,19 @@
   ]
  },
  {
-  "row": 382,
+  "row": 373,
+  "name": "Bhuvan Agarwal",
+  "due": 299,
+  "kind": "twice",
+  "outcome": "paid",
+  "refs": [
+   "635646841184",
+   "635353833868"
+  ],
+  "anyOne": true
+ },
+ {
+  "row": 374,
   "name": "Arjun Bose",
   "due": 749,
   "kind": "clean",
@@ -3806,7 +3727,7 @@
   ]
  },
  {
-  "row": 383,
+  "row": 375,
   "name": "Zoya Joshi",
   "due": 749,
   "kind": "clean",
@@ -3816,7 +3737,7 @@
   ]
  },
  {
-  "row": 384,
+  "row": 376,
   "name": "Pallavi Gowda",
   "due": 299,
   "kind": "clean",
@@ -3826,7 +3747,7 @@
   ]
  },
  {
-  "row": 385,
+  "row": 377,
   "name": "Ananya Sen",
   "due": 749,
   "kind": "clean",
@@ -3836,7 +3757,7 @@
   ]
  },
  {
-  "row": 386,
+  "row": 378,
   "name": "Jahnavi Bose",
   "due": 299,
   "kind": "clean",
@@ -3846,7 +3767,7 @@
   ]
  },
  {
-  "row": 387,
+  "row": 379,
   "name": "Keerthana Kulkarni",
   "due": 299,
   "kind": "clean",
@@ -3856,17 +3777,7 @@
   ]
  },
  {
-  "row": 388,
-  "name": "Dhruv Menon",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634549688624"
-  ]
- },
- {
-  "row": 389,
+  "row": 380,
   "name": "Bhavana Fernandes",
   "due": 299,
   "kind": "clean",
@@ -3876,7 +3787,7 @@
   ]
  },
  {
-  "row": 390,
+  "row": 381,
   "name": "Devika Thomas",
   "due": 299,
   "kind": "clean",
@@ -3886,7 +3797,7 @@
   ]
  },
  {
-  "row": 391,
+  "row": 382,
   "name": "Tejas Verma",
   "due": 299,
   "kind": "clean",
@@ -3896,17 +3807,29 @@
   ]
  },
  {
-  "row": 392,
-  "name": "Meera Bose",
-  "due": 499,
-  "kind": "group",
+  "row": 383,
+  "name": "Nisha Singh",
+  "due": 299,
+  "kind": "split",
   "outcome": "paid",
   "refs": [
-   "634708929059"
+   "635861165252",
+   "634733811083"
+  ],
+  "split": true
+ },
+ {
+  "row": 384,
+  "name": "Tanvi Chandra",
+  "due": 749,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "635720955010"
   ]
  },
  {
-  "row": 393,
+  "row": 385,
   "name": "Zubin Prasad",
   "due": 749,
   "kind": "clean",
@@ -3916,17 +3839,7 @@
   ]
  },
  {
-  "row": 394,
-  "name": "Aditi Prasad",
-  "due": 299,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "634669239650"
-  ]
- },
- {
-  "row": 395,
+  "row": 386,
   "name": "Nikhil Menon",
   "due": 499,
   "kind": "clean",
@@ -3936,17 +3849,7 @@
   ]
  },
  {
-  "row": 396,
-  "name": "Harsh Mishra",
-  "due": 499,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "634708929059"
-  ]
- },
- {
-  "row": 397,
+  "row": 387,
   "name": "Devika Hegde",
   "due": 299,
   "kind": "clean",
@@ -3956,27 +3859,27 @@
   ]
  },
  {
-  "row": 398,
-  "name": "Pooja Ghosh",
-  "due": 749,
-  "kind": "noref",
+  "row": 388,
+  "name": "Rachit Mehta",
+  "due": 299,
+  "kind": "typo",
   "outcome": "paid",
   "refs": [
-   "636610852090"
+   "636219008775"
   ]
  },
  {
-  "row": 399,
-  "name": "Keerthana Menon",
-  "due": 749,
-  "kind": "noref",
+  "row": 389,
+  "name": "Nikhil Shah",
+  "due": 499,
+  "kind": "group",
   "outcome": "paid",
   "refs": [
-   "635183612685"
+   "634675180175"
   ]
  },
  {
-  "row": 400,
+  "row": 390,
   "name": "Yash Varma",
   "due": 749,
   "kind": "clean",
@@ -3986,7 +3889,7 @@
   ]
  },
  {
-  "row": 401,
+  "row": 391,
   "name": "Charan Dutta",
   "due": 749,
   "kind": "clean",
@@ -3996,7 +3899,7 @@
   ]
  },
  {
-  "row": 402,
+  "row": 392,
   "name": "Rahul Mishra",
   "due": 749,
   "kind": "clean",
@@ -4006,17 +3909,27 @@
   ]
  },
  {
-  "row": 403,
-  "name": "Lavanya Bhat",
-  "due": 299,
-  "kind": "parent",
+  "row": 393,
+  "name": "Vaishnavi Agarwal",
+  "due": 499,
+  "kind": "group",
   "outcome": "paid",
   "refs": [
-   "635148173689"
+   "634675180175"
   ]
  },
  {
-  "row": 404,
+  "row": 394,
+  "name": "Neha Dutta",
+  "due": 749,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "636937305681"
+  ]
+ },
+ {
+  "row": 395,
   "name": "Akash Fernandes",
   "due": 499,
   "kind": "clean",
@@ -4026,37 +3939,27 @@
   ]
  },
  {
-  "row": 405,
-  "name": "Harsh Kulkarni",
-  "due": 749,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635272074013"
-  ]
- },
- {
-  "row": 406,
-  "name": "Arjun Naidu",
-  "due": 299,
+  "row": 396,
+  "name": "Kavya Bose",
+  "due": 499,
   "kind": "group",
   "outcome": "paid",
   "refs": [
-   "636077147846"
+   "634675180175"
   ]
  },
  {
-  "row": 407,
-  "name": "Bhuvan Ghosh",
-  "due": 299,
-  "kind": "group",
+  "row": 397,
+  "name": "Pooja Roy",
+  "due": 499,
+  "kind": "typo",
   "outcome": "paid",
   "refs": [
-   "636077147846"
+   "634731573772"
   ]
  },
  {
-  "row": 408,
+  "row": 398,
   "name": "Rohan Fernandes",
   "due": 749,
   "kind": "clean",
@@ -4066,7 +3969,26 @@
   ]
  },
  {
-  "row": 409,
+  "row": 399,
+  "name": "Pranav Kamath",
+  "due": 299,
+  "kind": "cash",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
+ },
+ {
+  "row": 400,
+  "name": "Zoya Singh",
+  "due": 299,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "634598221925"
+  ]
+ },
+ {
+  "row": 401,
   "name": "Yamini Pai",
   "due": 749,
   "kind": "clean",
@@ -4076,7 +3998,17 @@
   ]
  },
  {
-  "row": 410,
+  "row": 402,
+  "name": "Devika Jain",
+  "due": 499,
+  "kind": "script",
+  "outcome": "paid",
+  "refs": [
+   "636406122649"
+  ]
+ },
+ {
+  "row": 403,
   "name": "Utkarsh Kumar",
   "due": 749,
   "kind": "clean",
@@ -4086,7 +4018,7 @@
   ]
  },
  {
-  "row": 411,
+  "row": 404,
   "name": "Charan Mishra",
   "due": 749,
   "kind": "clean",
@@ -4096,17 +4028,7 @@
   ]
  },
  {
-  "row": 412,
-  "name": "Arjun Kulkarni",
-  "due": 299,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "636707673151"
-  ]
- },
- {
-  "row": 413,
+  "row": 405,
   "name": "Zubin Kumar",
   "due": 749,
   "kind": "clean",
@@ -4116,7 +4038,7 @@
   ]
  },
  {
-  "row": 414,
+  "row": 406,
   "name": "Pooja Patil",
   "due": 299,
   "kind": "clean",
@@ -4126,15 +4048,7 @@
   ]
  },
  {
-  "row": 415,
-  "name": "Kiran Patel",
-  "due": 299,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 416,
+  "row": 407,
   "name": "Aditi Trivedi",
   "due": 749,
   "kind": "clean",
@@ -4144,7 +4058,7 @@
   ]
  },
  {
-  "row": 417,
+  "row": 408,
   "name": "Srinidhi Desai",
   "due": 299,
   "kind": "clean",
@@ -4154,7 +4068,7 @@
   ]
  },
  {
-  "row": 418,
+  "row": 409,
   "name": "Pranav Hegde",
   "due": 299,
   "kind": "clean",
@@ -4164,17 +4078,19 @@
   ]
  },
  {
-  "row": 419,
-  "name": "Raghav Naidu",
-  "due": 499,
-  "kind": "typo",
+  "row": 410,
+  "name": "Rahul Kamath",
+  "due": 749,
+  "kind": "twice",
   "outcome": "paid",
   "refs": [
-   "635277844066"
-  ]
+   "634272367354",
+   "635860668339"
+  ],
+  "anyOne": true
  },
  {
-  "row": 420,
+  "row": 411,
   "name": "Keerthana Desai",
   "due": 299,
   "kind": "clean",
@@ -4184,7 +4100,7 @@
   ]
  },
  {
-  "row": 421,
+  "row": 412,
   "name": "Bhavana Sharma",
   "due": 499,
   "kind": "clean",
@@ -4194,7 +4110,7 @@
   ]
  },
  {
-  "row": 422,
+  "row": 413,
   "name": "Srinidhi Joshi",
   "due": 499,
   "kind": "clean",
@@ -4204,18 +4120,17 @@
   ]
  },
  {
-  "row": 423,
-  "name": "Raghav Iyer",
+  "row": 414,
+  "name": "Mohit Singh",
   "due": 299,
-  "kind": "reused",
+  "kind": "noref",
   "outcome": "paid",
   "refs": [
-   "635670290575"
-  ],
-  "personOk": true
+   "635631356942"
+  ]
  },
  {
-  "row": 424,
+  "row": 415,
   "name": "Manasa Shetty",
   "due": 499,
   "kind": "clean",
@@ -4225,15 +4140,7 @@
   ]
  },
  {
-  "row": 425,
-  "name": "Zoya Desai",
-  "due": 299,
-  "kind": "missing",
-  "outcome": "unpaid",
-  "refs": []
- },
- {
-  "row": 426,
+  "row": 416,
   "name": "Bhuvan Kamath",
   "due": 749,
   "kind": "clean",
@@ -4243,7 +4150,17 @@
   ]
  },
  {
-  "row": 427,
+  "row": 417,
+  "name": "Aisha Nair",
+  "due": 499,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "634847574312"
+  ]
+ },
+ {
+  "row": 418,
   "name": "Aryan Ghosh",
   "due": 499,
   "kind": "clean",
@@ -4253,17 +4170,7 @@
   ]
  },
  {
-  "row": 428,
-  "name": "Akash Desai",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "636039523634"
-  ]
- },
- {
-  "row": 429,
+  "row": 419,
   "name": "Bhavana Nair",
   "due": 299,
   "kind": "clean",
@@ -4273,46 +4180,17 @@
   ]
  },
  {
-  "row": 430,
-  "name": "Kiran Das",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "636039523634"
-  ]
- },
- {
-  "row": 431,
-  "name": "Shreya Agarwal",
-  "due": 749,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "636039523634"
-  ]
- },
- {
-  "row": 432,
-  "name": "Sameer Iyer",
+  "row": 420,
+  "name": "Shreya Kamath",
   "due": 299,
-  "kind": "typo",
-  "outcome": "paid",
+  "kind": "short",
+  "outcome": "short",
   "refs": [
-   "634853785545"
+   "635551804365"
   ]
  },
  {
-  "row": 433,
-  "name": "Rohan Trivedi",
-  "due": 299,
-  "kind": "reused",
-  "outcome": "unpaid",
-  "refs": [],
-  "personOk": true
- },
- {
-  "row": 434,
+  "row": 421,
   "name": "Nikhil Bhat",
   "due": 499,
   "kind": "clean",
@@ -4322,7 +4200,7 @@
   ]
  },
  {
-  "row": 435,
+  "row": 422,
   "name": "Raghav Agarwal",
   "due": 299,
   "kind": "clean",
@@ -4332,17 +4210,7 @@
   ]
  },
  {
-  "row": 436,
-  "name": "Aarav Kamath",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635532892833"
-  ]
- },
- {
-  "row": 437,
+  "row": 423,
   "name": "Keerthana Sharma",
   "due": 499,
   "kind": "clean",
@@ -4352,7 +4220,7 @@
   ]
  },
  {
-  "row": 438,
+  "row": 424,
   "name": "Rohan Kulkarni",
   "due": 499,
   "kind": "clean",
@@ -4362,7 +4230,7 @@
   ]
  },
  {
-  "row": 439,
+  "row": 425,
   "name": "Lakshya Menon",
   "due": 499,
   "kind": "clean",
@@ -4372,7 +4240,7 @@
   ]
  },
  {
-  "row": 440,
+  "row": 426,
   "name": "Aarav Kumar",
   "due": 299,
   "kind": "clean",
@@ -4382,7 +4250,7 @@
   ]
  },
  {
-  "row": 441,
+  "row": 427,
   "name": "Charan Pai",
   "due": 299,
   "kind": "clean",
@@ -4392,7 +4260,17 @@
   ]
  },
  {
-  "row": 442,
+  "row": 428,
+  "name": "Utkarsh Mehta",
+  "due": 749,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "635275440345"
+  ]
+ },
+ {
+  "row": 429,
   "name": "Karan Bose",
   "due": 499,
   "kind": "clean",
@@ -4402,7 +4280,37 @@
   ]
  },
  {
-  "row": 443,
+  "row": 430,
+  "name": "Sahana Kapoor",
+  "due": 499,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "634504574248"
+  ]
+ },
+ {
+  "row": 431,
+  "name": "Krithika Ghosh",
+  "due": 749,
+  "kind": "clean",
+  "outcome": "paid",
+  "refs": [
+   "634219999219"
+  ]
+ },
+ {
+  "row": 432,
+  "name": "Keerthana Bhat",
+  "due": 749,
+  "kind": "nick",
+  "outcome": "paid",
+  "refs": [
+   "635714485606"
+  ]
+ },
+ {
+  "row": 433,
   "name": "Mohit Shah",
   "due": 749,
   "kind": "clean",
@@ -4412,17 +4320,7 @@
   ]
  },
  {
-  "row": 444,
-  "name": "Srinidhi Singh",
-  "due": 499,
-  "kind": "noref",
-  "outcome": "paid",
-  "refs": [
-   "636291719742"
-  ]
- },
- {
-  "row": 445,
+  "row": 434,
   "name": "Arjun Hegde",
   "due": 499,
   "kind": "clean",
@@ -4432,7 +4330,7 @@
   ]
  },
  {
-  "row": 446,
+  "row": 435,
   "name": "Dhruv Naidu",
   "due": 499,
   "kind": "clean",
@@ -4442,7 +4340,17 @@
   ]
  },
  {
-  "row": 447,
+  "row": 436,
+  "name": "Utkarsh Chandra",
+  "due": 299,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "634219470358"
+  ]
+ },
+ {
+  "row": 437,
   "name": "Ritika Iyer",
   "due": 499,
   "kind": "clean",
@@ -4452,7 +4360,17 @@
   ]
  },
  {
-  "row": 448,
+  "row": 438,
+  "name": "Janhvi Menon",
+  "due": 499,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "634373660351"
+  ]
+ },
+ {
+  "row": 439,
   "name": "Uma Saxena",
   "due": 499,
   "kind": "clean",
@@ -4462,7 +4380,7 @@
   ]
  },
  {
-  "row": 449,
+  "row": 440,
   "name": "Karan Jain",
   "due": 299,
   "kind": "clean",
@@ -4472,7 +4390,7 @@
   ]
  },
  {
-  "row": 450,
+  "row": 441,
   "name": "Ritika Fernandes",
   "due": 299,
   "kind": "clean",
@@ -4482,7 +4400,25 @@
   ]
  },
  {
-  "row": 451,
+  "row": 442,
+  "name": "Neha Shetty",
+  "due": 499,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "634240917278"
+  ]
+ },
+ {
+  "row": 443,
+  "name": "Neha Yadav",
+  "due": 499,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 444,
   "name": "Tanvi Ghosh",
   "due": 299,
   "kind": "clean",
@@ -4492,7 +4428,17 @@
   ]
  },
  {
-  "row": 452,
+  "row": 445,
+  "name": "Manasa Kamath",
+  "due": 499,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "634980285852"
+  ]
+ },
+ {
+  "row": 446,
   "name": "Ishita Bhat",
   "due": 499,
   "kind": "clean",
@@ -4502,7 +4448,7 @@
   ]
  },
  {
-  "row": 453,
+  "row": 447,
   "name": "Reema Shetty",
   "due": 499,
   "kind": "clean",
@@ -4512,7 +4458,7 @@
   ]
  },
  {
-  "row": 454,
+  "row": 448,
   "name": "Divya Das",
   "due": 749,
   "kind": "clean",
@@ -4522,7 +4468,7 @@
   ]
  },
  {
-  "row": 455,
+  "row": 449,
   "name": "Rahul Hegde",
   "due": 499,
   "kind": "clean",
@@ -4532,7 +4478,7 @@
   ]
  },
  {
-  "row": 456,
+  "row": 450,
   "name": "Pooja Iyer",
   "due": 499,
   "kind": "clean",
@@ -4542,7 +4488,7 @@
   ]
  },
  {
-  "row": 457,
+  "row": 451,
   "name": "Uma Hegde",
   "due": 749,
   "kind": "clean",
@@ -4552,7 +4498,7 @@
   ]
  },
  {
-  "row": 458,
+  "row": 452,
   "name": "Charan Mehta",
   "due": 499,
   "kind": "clean",
@@ -4562,17 +4508,25 @@
   ]
  },
  {
-  "row": 459,
-  "name": "Bhuvan Joshi",
+  "row": 453,
+  "name": "Anirudh Kamath",
   "due": 749,
-  "kind": "typo",
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 454,
+  "name": "Anirudh Yadav",
+  "due": 299,
+  "kind": "noref",
   "outcome": "paid",
   "refs": [
-   "634084667145"
+   "636774527462"
   ]
  },
  {
-  "row": 460,
+  "row": 455,
   "name": "Divya Kamath",
   "due": 499,
   "kind": "clean",
@@ -4582,7 +4536,7 @@
   ]
  },
  {
-  "row": 461,
+  "row": 456,
   "name": "Zoya Mishra",
   "due": 299,
   "kind": "clean",
@@ -4592,7 +4546,7 @@
   ]
  },
  {
-  "row": 462,
+  "row": 457,
   "name": "Aryan Agarwal",
   "due": 749,
   "kind": "clean",
@@ -4602,7 +4556,7 @@
   ]
  },
  {
-  "row": 463,
+  "row": 458,
   "name": "Janhvi Thomas",
   "due": 499,
   "kind": "clean",
@@ -4612,7 +4566,7 @@
   ]
  },
  {
-  "row": 464,
+  "row": 459,
   "name": "Krithika Mehta",
   "due": 299,
   "kind": "clean",
@@ -4622,7 +4576,35 @@
   ]
  },
  {
-  "row": 465,
+  "row": 460,
+  "name": "Kavya Menon",
+  "due": 499,
+  "kind": "trick",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 461,
+  "name": "Reema Prasad",
+  "due": 749,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "635169347876"
+  ]
+ },
+ {
+  "row": 462,
+  "name": "Karan Iyer",
+  "due": 299,
+  "kind": "parent",
+  "outcome": "paid",
+  "refs": [
+   "636345054512"
+  ]
+ },
+ {
+  "row": 463,
   "name": "Tanvi Mishra",
   "due": 499,
   "kind": "clean",
@@ -4632,7 +4614,7 @@
   ]
  },
  {
-  "row": 466,
+  "row": 464,
   "name": "Srinidhi Das",
   "due": 299,
   "kind": "clean",
@@ -4642,7 +4624,7 @@
   ]
  },
  {
-  "row": 467,
+  "row": 465,
   "name": "Aisha Prasad",
   "due": 499,
   "kind": "clean",
@@ -4652,7 +4634,7 @@
   ]
  },
  {
-  "row": 468,
+  "row": 466,
   "name": "Madhav Iyer",
   "due": 299,
   "kind": "clean",
@@ -4662,7 +4644,7 @@
   ]
  },
  {
-  "row": 469,
+  "row": 467,
   "name": "Ananya Naidu",
   "due": 299,
   "kind": "clean",
@@ -4670,6 +4652,28 @@
   "refs": [
    "635154164276"
   ]
+ },
+ {
+  "row": 468,
+  "name": "Lakshya Krishnan",
+  "due": 299,
+  "kind": "twins",
+  "outcome": "paid",
+  "refs": [
+   "636773417641"
+  ],
+  "mustAsk": true
+ },
+ {
+  "row": 469,
+  "name": "Lakshya Kaushik",
+  "due": 299,
+  "kind": "twins",
+  "outcome": "paid",
+  "refs": [
+   "635275422033"
+  ],
+  "mustAsk": true
  },
  {
   "row": 470,
@@ -4713,6 +4717,27 @@
  },
  {
   "row": 474,
+  "name": "Devika Bose",
+  "due": 299,
+  "kind": "reused",
+  "outcome": "paid",
+  "refs": [
+   "635783951202"
+  ],
+  "personOk": true
+ },
+ {
+  "row": 475,
+  "name": "Sameer Mehta",
+  "due": 499,
+  "kind": "noref",
+  "outcome": "paid",
+  "refs": [
+   "634497901894"
+  ]
+ },
+ {
+  "row": 476,
   "name": "Akash Hegde",
   "due": 499,
   "kind": "clean",
@@ -4722,7 +4747,7 @@
   ]
  },
  {
-  "row": 475,
+  "row": 477,
   "name": "Ishaan Kapoor",
   "due": 749,
   "kind": "clean",
@@ -4732,7 +4757,7 @@
   ]
  },
  {
-  "row": 476,
+  "row": 478,
   "name": "Janhvi Jain",
   "due": 499,
   "kind": "clean",
@@ -4742,7 +4767,7 @@
   ]
  },
  {
-  "row": 477,
+  "row": 479,
   "name": "Sahana Kamath",
   "due": 299,
   "kind": "clean",
@@ -4752,7 +4777,7 @@
   ]
  },
  {
-  "row": 478,
+  "row": 480,
   "name": "Uma Mishra",
   "due": 749,
   "kind": "clean",
@@ -4762,27 +4787,44 @@
   ]
  },
  {
-  "row": 479,
-  "name": "Vikram Kamath",
-  "due": 749,
-  "kind": "short",
-  "outcome": "short",
-  "refs": [
-   "636679141773"
-  ]
+  "row": 481,
+  "name": "Deepika Dutta",
+  "due": 299,
+  "kind": "reused",
+  "outcome": "unpaid",
+  "refs": [],
+  "personOk": true
  },
  {
-  "row": 480,
-  "name": "Yamini Kapoor",
-  "due": 299,
-  "kind": "noref",
+  "row": 482,
+  "name": "Aishwarya Shetty",
+  "due": 749,
+  "kind": "clean",
   "outcome": "paid",
   "refs": [
-   "635122649185"
+   "635855269930"
   ]
  },
  {
-  "row": 481,
+  "row": 483,
+  "name": "Vikram Kamath",
+  "due": 749,
+  "kind": "missing",
+  "outcome": "unpaid",
+  "refs": []
+ },
+ {
+  "row": 484,
+  "name": "Zoya Bhat",
+  "due": 749,
+  "kind": "nick",
+  "outcome": "paid",
+  "refs": [
+   "634721997757"
+  ]
+ },
+ {
+  "row": 485,
   "name": "Sahana Patel",
   "due": 749,
   "kind": "clean",
@@ -4792,7 +4834,7 @@
   ]
  },
  {
-  "row": 482,
+  "row": 486,
   "name": "Bhuvan Prasad",
   "due": 299,
   "kind": "clean",
@@ -4802,7 +4844,7 @@
   ]
  },
  {
-  "row": 483,
+  "row": 487,
   "name": "Esha Saxena",
   "due": 299,
   "kind": "clean",
@@ -4812,7 +4854,7 @@
   ]
  },
  {
-  "row": 484,
+  "row": 488,
   "name": "Nisha Varma",
   "due": 499,
   "kind": "clean",
@@ -4822,7 +4864,7 @@
   ]
  },
  {
-  "row": 485,
+  "row": 489,
   "name": "Sahana Saxena",
   "due": 299,
   "kind": "clean",
@@ -4832,7 +4874,7 @@
   ]
  },
  {
-  "row": 486,
+  "row": 490,
   "name": "Deepika Sen",
   "due": 299,
   "kind": "clean",
@@ -4842,7 +4884,7 @@
   ]
  },
  {
-  "row": 487,
+  "row": 491,
   "name": "Varun Mishra",
   "due": 499,
   "kind": "clean",
@@ -4852,7 +4894,7 @@
   ]
  },
  {
-  "row": 488,
+  "row": 492,
   "name": "Yash Menon",
   "due": 499,
   "kind": "clean",
@@ -4862,7 +4904,7 @@
   ]
  },
  {
-  "row": 489,
+  "row": 493,
   "name": "Raghav Rao",
   "due": 299,
   "kind": "clean",
@@ -4872,17 +4914,7 @@
   ]
  },
  {
-  "row": 490,
-  "name": "Divya Naidu",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "635844250588"
-  ]
- },
- {
-  "row": 491,
+  "row": 494,
   "name": "Raghav Jain",
   "due": 749,
   "kind": "clean",
@@ -4892,7 +4924,7 @@
   ]
  },
  {
-  "row": 492,
+  "row": 495,
   "name": "Farhan Thomas",
   "due": 499,
   "kind": "clean",
@@ -4902,47 +4934,7 @@
   ]
  },
  {
-  "row": 493,
-  "name": "Tanvi Jain",
-  "due": 499,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635815913888"
-  ]
- },
- {
-  "row": 494,
-  "name": "Sanjana Yadav",
-  "due": 499,
-  "kind": "group",
-  "outcome": "paid",
-  "refs": [
-   "635815913888"
-  ]
- },
- {
-  "row": 495,
-  "name": "Nandini Fernandes",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636524315510"
-  ]
- },
- {
   "row": 496,
-  "name": "Anirudh Dutta",
-  "due": 299,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "634083599196"
-  ]
- },
- {
-  "row": 497,
   "name": "Pranav Patel",
   "due": 499,
   "kind": "clean",
@@ -4952,7 +4944,7 @@
   ]
  },
  {
-  "row": 498,
+  "row": 497,
   "name": "Bhuvan Saxena",
   "due": 749,
   "kind": "clean",
@@ -4962,7 +4954,7 @@
   ]
  },
  {
-  "row": 499,
+  "row": 498,
   "name": "Rahul Verma",
   "due": 499,
   "kind": "clean",
@@ -4972,7 +4964,7 @@
   ]
  },
  {
-  "row": 500,
+  "row": 499,
   "name": "Harsh Bose",
   "due": 299,
   "kind": "clean",
@@ -4982,13 +4974,23 @@
   ]
  },
  {
-  "row": 501,
+  "row": 500,
   "name": "Akash Pai",
   "due": 749,
   "kind": "clean",
   "outcome": "paid",
   "refs": [
    "635347857421"
+  ]
+ },
+ {
+  "row": 501,
+  "name": "Varun Nair",
+  "due": 299,
+  "kind": "typo",
+  "outcome": "paid",
+  "refs": [
+   "636487775167"
   ]
  },
  {
@@ -5003,6 +5005,16 @@
  },
  {
   "row": 503,
+  "name": "Uma Sharma",
+  "due": 299,
+  "kind": "ending",
+  "outcome": "paid",
+  "refs": [
+   "635213700594"
+  ]
+ },
+ {
+  "row": 504,
   "name": "Sanjana Kumar",
   "due": 299,
   "kind": "clean",
@@ -5012,7 +5024,7 @@
   ]
  },
  {
-  "row": 504,
+  "row": 505,
   "name": "Akash Naidu",
   "due": 749,
   "kind": "clean",
@@ -5022,23 +5034,13 @@
   ]
  },
  {
-  "row": 505,
+  "row": 506,
   "name": "Dhruv Rao",
   "due": 299,
   "kind": "clean",
   "outcome": "paid",
   "refs": [
    "635170690616"
-  ]
- },
- {
-  "row": 506,
-  "name": "Yash Yadav",
-  "due": 499,
-  "kind": "clean",
-  "outcome": "paid",
-  "refs": [
-   "636116596977"
   ]
  }
 ]

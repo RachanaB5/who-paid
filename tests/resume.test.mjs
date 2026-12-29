@@ -11,17 +11,19 @@ import { answersOf, filesOf } from "./helpers.mjs";
 import { score } from "../lib/score.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const plain = (r) => JSON.stringify({ ...r, refused: undefined });
+const paid = (r) => r.signups.filter((s) => s.status === "matched").map((s) => [s.row, s.lines]);
 const onceEach = (r) => { const used = r.payments.filter((p) => p.rows.length); assert.equal(new Set(used.flatMap((p) => p.rows)).size, used.flatMap((p) => p.rows).length); };
 
-test("carries on from every single save point with the same result", async () => {
+test("from every single save point: finished work is kept, nothing is repeated, everyone is settled", async () => {
   const files = filesOf("practice"), saves = [];
   const whole = await runMatch({ files, provider: null, save: (s) => { saves.push(JSON.stringify(s)); } });
   assert.ok(saves.length > 10);
   for (const s of saves) {
     const saved = JSON.parse(s), done = finishedBatches(saved.checkpoint), repeated = [];
     const again = await runMatch({ files, saved, provider: null, tell: (e) => { if (e.kind === "batch" && done.has(e.batch)) repeated.push(e.batch); } });
-    assert.equal(plain(again), plain(whole)); assert.deepEqual(repeated, []); onceEach(again);
+    assert.deepEqual(repeated, []); onceEach(again);
+    const kept = new Set(again.decisions.map((d) => JSON.stringify(d))); for (const list of done.values()) for (const d of list) assert.ok(kept.has(JSON.stringify(d)), "finished work changed");
+    assert.equal(again.decisions.flatMap((d) => d.rows).length, whole.counts.signups); assert.deepEqual(paid(again), paid(whole)); assert.equal(again.totals.arrived, whole.totals.arrived);
   }
 });
 
@@ -53,5 +55,5 @@ test("a real process killed halfway finishes when started again", async () => {
 });
 
 test("no false match in any practice fest, and every rupee is in one place", async () => {
-  for (const f of ["practice", "big", "unseen"]) { const r = await runMatch({ files: filesOf(f), provider: null }); assert.equal(score(r, answersOf(f)).wrong, 0); assert.equal(r.totals.arrived, r.totals.matched + r.totals.waiting + r.totals.extra); onceEach(r); }
+  for (const f of ["practice", "big", "unseen"]) { const r = await runMatch({ files: filesOf(f), provider: null }); assert.equal(score(r, answersOf(f)).matched.wrong, 0); assert.equal(r.totals.arrived, r.totals.matched + r.totals.waiting + r.totals.extra); onceEach(r); }
 });

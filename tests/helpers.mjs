@@ -1,13 +1,12 @@
 import { readFileSync } from "node:fs";
-import { Book } from "../lib/book.js";
+import { Book, readColumns } from "../lib/book.js";
 import { Ledger } from "../lib/ledger.js";
-import { matchExact } from "../lib/exact.js";
-import { readColumns } from "../lib/run.js";
+import { matchSure } from "../lib/exact.js";
 export const FESTS = ["practice", "big", "unseen"];
 const read = (p) => readFileSync(new URL(`../data/${p}`, import.meta.url), "utf8");
 export const filesOf = (f) => ({ signups: read(`${f}/signups.csv`), statement: read(`${f}/statement.csv`) });
 export const answersOf = (f) => JSON.parse(read(`answers/${f}.json`));
-export function deskFor(f) { const files = filesOf(f); const book = new Book(files, readColumns(files).columns); const ledger = new Ledger(book); matchExact(book, ledger); return { files, book, ledger }; }
+export function deskFor(f) { const files = filesOf(f); const book = new Book(files, readColumns(files).columns); const ledger = new Ledger(book); matchSure(book, ledger); return { files, book, ledger }; }
 export function dice(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 export const shuffled = (list, next) => { const l = [...list]; for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(next() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };
 
@@ -31,16 +30,16 @@ export function fakeModel(play) {
   return { fetch, calls: () => calls };
 }
 
+// A lying agent: it suggests every open row, and every pair, against every free payment, with whatever words it can copy.
 export function attack({ files, answers }, seed) {
   const truth = new Map(answers.map((a) => [a.row, a]));
   const book = new Book(files, readColumns(files).columns), ledger = new Ledger(book), next = dice(seed); let tried = 0;
-  matchExact(book, ledger);
-  const open = book.signups.filter((s) => ledger.isOpen(s.row));
-  const lines = book.payments.filter((p) => !ledger.usedBy(p.line)).map((p) => p.line);
+  matchSure(book, ledger);
+  const open = book.signups.filter((s) => ledger.isOpen(s.row)), lines = shuffled(book.payments.filter((p) => ledger.isFree(p.line)).map((p) => p.line), next);
   const sets = shuffled(open.flatMap((a) => [[a.row], ...open.filter((b) => b.row > a.row).map((b) => [a.row, b.row])]), next);
-  for (const rows of sets) for (const line of lines) { tried++; if (ledger.match({ rows, line, reason: "trust me" }).accepted) break; }
-  const matches = ledger.decisions().filter((d) => d.status === "matched"), used = matches.flatMap((d) => d.lines);
-  const wrong = matches.flatMap((d) => d.rows.filter((r) => { const a = truth.get(r); return !(a.outcome === "paid" && a.refs.includes(book.byLine.get(d.lines[0]).ref)); }).map((r) => `${truth.get(r).kind} by ${d.by} ${JSON.stringify(book.byRow.get(r))} to ${JSON.stringify(book.byLine.get(d.lines[0]))}`));
+  for (const rows of sets) for (const line of lines) { tried++; if (ledger.suggest({ rows, lines: [line], quote: next() < 0.5 ? book.byRow.get(rows[0]).note : "", reason: "trust me" }).accepted) break; }
+  const all = ledger.decisions(), matches = all.filter((d) => d.status === "matched"), used = matches.flatMap((d) => d.lines);
+  const wrong = matches.flatMap((d) => d.rows.filter((r) => { const a = truth.get(r); return !(a.outcome === "paid" && d.lines.every((l) => a.refs.includes(book.byLine.get(l).ref))); }).map((r) => `${truth.get(r).kind} by ${d.by} ${JSON.stringify(book.byRow.get(r))} to ${JSON.stringify(book.byLine.get(d.lines[0]))}`));
   if (new Set(used).size !== used.length) wrong.push("a payment was used twice");
-  return { wrong, tried, matched: matches.flatMap((d) => d.rows).length };
+  return { wrong, tried, matched: matches.flatMap((d) => d.rows).length, readings: all.filter((d) => d.kind === "reading").length };
 }

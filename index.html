@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaidProof, match fest sign ups to UPI payments</title>
+<meta name="description" content="Add your college fest's sign up sheet and bank statement. PaidProof finds the payment behind each student, shows the statement line, and asks you about the unclear ones.">
+<meta property="og:title" content="Know who paid for your fest, and see the proof">
+<meta property="og:description" content="PaidProof matches fest sign ups to the UPI payments on a bank statement and shows the line behind every match.">
+<meta property="og:image" content="/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181818" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand title-3" href="/"><img src="/favicon.svg" alt="" width="24" height="24">PaidProof</a>
+  <nav class="nav-links" aria-label="Main">
+    <a class="title-4" href="#match">Match</a><a class="title-4" href="#how">How it works</a><a class="title-4" href="#questions">Questions</a>
+  </nav>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open the menu"><span></span><span></span></button>
+</header>
+<div class="menu" id="menu" hidden><nav aria-label="Main, small screens"><a class="heading-4" href="#match">Match</a><a class="heading-4" href="#how">How it works</a><a class="heading-4" href="#questions">Questions</a></nav></div>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <h1 class="heading-1">Know who paid for your fest<br>and see the proof</h1>
+      <p class="body-3 lede">Add the sign up sheet and the bank statement. Code matches the clear payments. An agent reads the notes that explain the rest, shows you the line behind each one, and waits for your yes.</p>
+      <div class="hero-act">
+        <button class="btn button-md" type="button" id="hero-start">Match a sample fest</button>
+        <a class="link button-md" href="#match" id="hero-own">Use your own files</a>
+      </div>
+      <p class="caption-2 quiet">Free. Your files are not stored on our server.</p>
+    </div>
+    <figure class="pair">
+      <div class="sheet">
+        <p class="caption-1 quiet">Sign up sheet, row 84</p>
+        <p class="title-2">Dhruv Chandra owes ₹299</p>
+        <p class="title-2" lang="hi">मम्मी के अकाउंट से भेजा है, <mark>नाम सुनीता</mark></p>
+        <p class="caption-2 quiet">In the note: “Sent from mummy’s account, the name is Sunita”</p>
+      </div>
+      <div class="sheet">
+        <p class="caption-1 quiet">Bank statement, line 88</p>
+        <p class="raw mono on">UPI/CR/636706366498/<mark>SUNITA HEGDE</mark>, <mark>299.00</mark></p>
+        <p class="caption-2 verdict"><i class="ic ok" data-ic="check-circle"></i>The amount fits and no one else is using this payment</p>
+      </div>
+      <figcaption class="caption-2 quiet">From the small sample. You get the last word with one tap.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap" id="match" aria-labelledby="match-h">
+    <h2 class="heading-3" id="match-h">Match a fest</h2>
+    <div class="desk" id="desk"><noscript><p class="body-3">This tool needs JavaScript. You can also run it from the terminal, as the readme explains.</p></noscript></div>
+  </section>
+
+  <section class="tagline wrap"><p class="heading-2" id="tagline">500 sign ups. One bank statement.<br>Every rupee accounted for.</p></section>
+
+  <section class="wrap" id="how" aria-labelledby="how-h">
+    <h2 class="heading-3" id="how-h">How it works</h2>
+    <ol class="steps">
+      <li><h3 class="heading-6">Code settles what the files prove</h3><p class="body-3">The right reference, a slip of one digit, a phone number, a full name that fits one person. No AI is involved.</p></li>
+      <li><h3 class="heading-6">The agent reads the notes</h3><p class="body-3">“Papa paid”, a nickname, two part payments, a name in Hindi or Kannada. It also knows that “will pay tomorrow” is not a payment.</p></li>
+      <li><h3 class="heading-6">A checker tests every suggestion</h3><p class="body-3">The money must add up, the payment must be free, and the quoted words must be in the note. If not, it is refused.</p></li>
+      <li><h3 class="heading-6">You say yes or no</h3><p class="body-3">Anything that rests on a note waits for you, next to the statement line. So do shared payments and short ones.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap" id="questions" aria-labelledby="faq-h">
+    <h2 class="heading-3" id="faq-h">Questions</h2>
+    <div class="faq">
+      <details><summary class="title-2">Which files do I need?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">Two CSV files: the sign up sheet from your form, and the bank statement for those days. In Google Sheets or Excel, choose download as CSV. The sheet needs a name, an amount and the payment reference the student typed.</p></details>
+      <details><summary class="title-2">Can the AI invent a match?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">It cannot mark anyone as paid. It can only suggest a payment and quote the student’s note, and the checker refuses it if the money does not add up, the payment is taken, or the quote is not in the note. What passes still waits for your yes.</p></details>
+      <details><summary class="title-2">What if my laptop dies halfway?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">Progress is saved in this browser after every few students. Open the page again and press Carry on. Finished students are not read again and no payment is used twice.</p></details>
+      <details><summary class="title-2">What happens to my students’ details?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">The files are read in memory while a run is going and are not stored on our server. If a student wrote a note that has to be read, their name, note and possible payments are sent to the AI model. Phone numbers are not. The <a href="/privacy.html">privacy page</a> has the details.</p></details>
+      <details><summary class="title-2">What if two students send the same screenshot?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">Neither is marked as paid. Both go to you, side by side with the one payment, so you can ask them.</p></details>
+      <details><summary class="title-2">Can I run it on my own computer?<i class="ic" data-ic="caret-down"></i></summary><p class="body-3">Yes. It is open source, and it runs from the terminal with your own model key. <a href="https://github.com/RachanaB5/paidproof">See the code</a>.</p></details>
+    </div>
+  </section>
+
+  <section class="wrap last"><h2 class="heading-3">Have a statement to check?</h2><p class="body-3">Try it on the sample first, then use your own files.</p><button class="btn button-md" type="button" id="last-start">Match a sample fest</button></section>
+</main>
+
+<footer class="foot wrap"><p class="caption-2">PaidProof. Every sample student and payment is made up.</p><nav aria-label="Footer"><a class="caption-1" href="/privacy.html">Privacy and terms</a><a class="caption-1" href="https://github.com/RachanaB5/paidproof">Code</a></nav></footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
