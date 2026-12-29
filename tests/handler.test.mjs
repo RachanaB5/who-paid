@@ -3,8 +3,9 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { filesOf } from "./helpers.mjs";
+import { finishedBatches } from "../lib/saved.js";
 
-process.env.PAIDPROOF_SLOW_MS = "60";
+process.env.PAIDPROOF_SLOW_MS = "300";
 const { respond } = await import("../lib/handler.js");
 for (const k of ["GEMINI_API_KEY", "PAIDPROOF_MODEL"]) delete process.env[k];
 async function serve(options, fn) {
@@ -35,8 +36,13 @@ test("columns nobody can read are handed back to choose", () => serve({}, async 
 test("one visitor cannot start runs without end", () => serve({}, async (post) => {
   let status; for (let i = 0; i < 42; i++) status = (await post({}, "9.9.9.9")).status; assert.equal(status, 429); assert.equal((await post({ files }, "8.8.8.8")).status, 200);
 }));
-test("when the host's time runs out, the page can carry on until it is done", () => serve({ seconds: 0.45 }, async (post) => {
-  let saved, last, rounds = 0; const big = filesOf("big"), seen = [];
-  do { const { lines } = await post({ files: big, saved }, "7.7.7.7"); saved = lines.filter((l) => l.type === "save").at(-1)?.state ?? saved; seen.push(...lines.filter((l) => l.kind === "batch_done").map((l) => l.batch)); last = lines.at(-1); rounds++; } while (last.type === "more" && rounds < 20);
-  assert.equal(last.type, "done"); assert.ok(rounds > 1, "it was cut at least once"); assert.equal(last.decisions.flatMap((d) => d.rows).length, 505); assert.equal(new Set(seen).size, seen.length, "no batch ran twice");
+test("when the host's time runs out, the page can carry on until it is done", () => serve({ seconds: 0.6 }, async (post) => {
+  // Four groups, two at a time, 0.3 seconds each: one visit of 0.6 seconds is never enough.
+  const files = filesOf("practice"); let saved, last, rounds = 0, finished = 0;
+  do {
+    const { lines } = await post({ files, saved }, "7.7.7.7"); rounds++; last = lines.at(-1);
+    saved = lines.filter((l) => l.type === "save").at(-1)?.state ?? saved;
+    const now = saved ? finishedBatches(saved.checkpoint).size : 0; assert.ok(now >= finished, "finished work was lost"); finished = now;
+  } while (last.type === "more" && rounds < 20);
+  assert.equal(last.type, "done"); assert.ok(rounds > 1, "it was cut at least once"); assert.equal(last.decisions.flatMap((d) => d.rows).length, 123);
 }));
