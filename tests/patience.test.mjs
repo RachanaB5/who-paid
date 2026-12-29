@@ -31,6 +31,13 @@ test("a model that is overloaded for a while is asked again", async () => {
   const r = await runMatch({ files, provider: m.provider, tell: m.tell }); assert.equal(r.counts.signups, 123); assert.ok(c.naps.length >= 5);
 });
 
+test("an answer that is cut off halfway is asked for again", async () => {
+  const half = 'data: {"id":"x","object":"chat.completion.chunk","model":"stand-in","choices":[{"index":0,"delta":{"role":"assistant","content":"Let me l"},"finish_reason":null}]}\n\n', c = clock(), stream = (text) => new Response(text, { headers: { "content-type": "text/event-stream" } });
+  const m = model((n) => (n % 3 === 0 ? stream(half) : n === 4 ? stream("") : null), c), clean = model(() => null, clock());
+  const r = await runMatch({ files, provider: m.provider, tell: m.tell }), good = await runMatch({ files, provider: clean.provider });
+  assert.deepEqual({ ...r.counts }, { ...good.counts }); assert.ok(m.calls() > clean.calls());
+});
+
 test("with no calls left today, plain rules finish the job and nothing extra is marked as paid", async () => {
   const c = clock(), m = model(() => full("9h12m4s", "Day"), c);
   const r = await runMatch({ files, provider: m.provider, tell: m.tell }), plain = await runMatch({ files, provider: null });
